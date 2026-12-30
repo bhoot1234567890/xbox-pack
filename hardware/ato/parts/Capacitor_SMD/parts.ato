@@ -1,0 +1,70 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component C_0402_120pF_C106996:
+    """120pF 50V C0G (YAGEO CC0402JRNPO9BN121, LCSC C106996)."""
+    trait is_atomic_part<manufacturer="YAGEO", partnumber="CC0402JRNPO9BN121", footprint="C_0402_1005Metric.kicad_mod", symbol="C_0402_120pF_C106996.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C106996", manufacturer="YAGEO", partno="CC0402JRNPO9BN121">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component C_0402_33nF_C326974:
+    """33nF 25V X7R (YAGEO CC0402KRX7R8BB333, LCSC C326974)."""
+    trait is_atomic_part<manufacturer="YAGEO", partnumber="CC0402KRX7R8BB333", footprint="C_0402_1005Metric.kicad_mod", symbol="C_0402_33nF_C326974.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C326974", manufacturer="YAGEO", partno="CC0402KRX7R8BB333">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component C_0402_100nF_C1525:
+    """100nF 16V X7R (Samsung CL05B104KO5NNNC, LCSC C1525)."""
+    trait is_atomic_part<manufacturer="Samsung", partnumber="CL05B104KO5NNNC", footprint="C_0402_1005Metric.kicad_mod", symbol="C_0402_100nF_C1525.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C1525", manufacturer="Samsung", partno="CL05B104KO5NNNC">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component C_0402_1uF_C52923:
+    """1uF 25V X5R (Samsung CL05A105KA5NQNC, LCSC C52923)."""
+    trait is_atomic_part<manufacturer="Samsung", partnumber="CL05A105KA5NQNC", footprint="C_0402_1005Metric.kicad_mod", symbol="C_0402_1uF_C52923.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C52923", manufacturer="Samsung", partno="CL05A105KA5NQNC">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component C_0603_4u7_C19666:
+    """4.7uF 16V X5R (Samsung CL10A475KO8NNNC, LCSC C19666)."""
+    trait is_atomic_part<manufacturer="Samsung", partnumber="CL10A475KO8NNNC", footprint="C_0603_1608Metric.kicad_mod", symbol="C_0603_4u7_C19666.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C19666", manufacturer="Samsung", partno="CL10A475KO8NNNC">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component C_0805_22uF_C45783:
+    """22uF 25V X5R (Samsung CL21A226MAQNNNE, LCSC C45783)."""
+    trait is_atomic_part<manufacturer="Samsung", partnumber="CL21A226MAQNNNE", footprint="C_0805_2012Metric.kicad_mod", symbol="C_0805_22uF_C45783.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C45783", manufacturer="Samsung", partno="CL21A226MAQNNNE">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component C_0603_10uF_C96446:
+    """10uF 25V X5R (Samsung CL10A106MA8NRNC, LCSC C96446)."""
+    trait is_atomic_part<manufacturer="Samsung", partnumber="CL10A106MA8NRNC", footprint="C_0603_1608Metric.kicad_mod", symbol="C_0603_10uF_C96446.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C96446", manufacturer="Samsung", partno="CL10A106MA8NRNC">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component C_1206_100uF_C883598:
+    """100uF 10V X5R (Murata GRM31CR61A107MEA8L, LCSC C883598)."""
+    trait is_atomic_part<manufacturer="Murata", partnumber="GRM31CR61A107MEA8L", footprint="C_Murata_GRM31_1206.kicad_mod", symbol="C_1206_100uF_C883598.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C883598", manufacturer="Murata", partno="GRM31CR61A107MEA8L">
+    trait has_designator_prefix<prefix="C">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2

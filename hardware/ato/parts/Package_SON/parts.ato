@@ -1,0 +1,26 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component TVS_PTVS5V5D1BL_C553450:
+    """5.5V bidirectional ESD clamp (Nexperia PTVS5V5D1BLYL, LCSC C553450)."""
+    trait is_atomic_part<manufacturer="Nexperia", partnumber="PTVS5V5D1BLYL", footprint="Nexperia_SOD882.kicad_mod", symbol="TVS_PTVS5V5D1BL_C553450.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C553450", manufacturer="Nexperia", partno="PTVS5V5D1BLYL">
+    trait has_designator_prefix<prefix="D">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component IC_BQ29700_C183096:
+    """1-cell protector, OVP 4.275V / UVP 2.8V / OCD 100mV (Texas Instruments BQ29700DSER, LCSC C183096)."""
+    trait is_atomic_part<manufacturer="Texas Instruments", partnumber="BQ29700DSER", footprint="WSON-6_1.5x1.5mm_P0.5mm.kicad_mod", symbol="IC_BQ29700_C183096.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C183096", manufacturer="Texas Instruments", partno="BQ29700DSER">
+    trait has_designator_prefix<prefix="U">
+    signal nc ~ pin 1
+    signal cout ~ pin 2
+    signal dout ~ pin 3
+    signal vss ~ pin 4
+    signal bat ~ pin 5
+    signal v_minus ~ pin 6

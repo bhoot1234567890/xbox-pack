@@ -1,0 +1,13 @@
+requires-atopile: ^0.15.0
+
+paths:
+  src: ./
+  layout: ./layouts
+
+builds:
+  default:
+    entry: main.ato:XboxPack
+    targets:
+    - default
+    - bom
+    standardize_designators: false

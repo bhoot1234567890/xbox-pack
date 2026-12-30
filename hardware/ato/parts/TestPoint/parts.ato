@@ -1,0 +1,35 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component NTC_10k_B3950_C5439706:
+    """10k 1% B3950 leaded NTC. Hand solder parallel leads flat on F.Cu after reflow, stake leads and bond bead to cell (SURGING MF52A103F3950, LCSC C5439706)."""
+    trait is_atomic_part<manufacturer="SURGING", partnumber="MF52A103F3950", footprint="MF52A_HandLap_P2.00mm.kicad_mod", symbol="NTC_10k_B3950_C5439706.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C5439706", manufacturer="SURGING", partno="MF52A103F3950">
+    trait has_designator_prefix<prefix="TH">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component Pad_3x3mm:
+    """3.0mm solder pad (bare copper, no BOM line)."""
+    trait is_atomic_part<manufacturer="KiCad", partnumber="TestPoint_Pad_3.0x3.0mm", footprint="TestPoint_Pad_3.0x3.0mm.kicad_mod", symbol="Pad_3x3mm.kicad_sym">
+    trait has_part_removed
+    trait has_designator_prefix<prefix="J">
+    signal contact ~ pin 1
+
+component Pad_2x2mm:
+    """2.0mm solder pad (bare copper, no BOM line)."""
+    trait is_atomic_part<manufacturer="KiCad", partnumber="TestPoint_Pad_2.0x2.0mm", footprint="TestPoint_Pad_2.0x2.0mm.kicad_mod", symbol="Pad_2x2mm.kicad_sym">
+    trait has_part_removed
+    trait has_designator_prefix<prefix="J">
+    signal contact ~ pin 1
+
+component Pad_1p5mm:
+    """1.5mm solder pad (bare copper, no BOM line)."""
+    trait is_atomic_part<manufacturer="KiCad", partnumber="TestPoint_Pad_1.5x1.5mm", footprint="TestPoint_Pad_1.5x1.5mm.kicad_mod", symbol="Pad_1p5mm.kicad_sym">
+    trait has_part_removed
+    trait has_designator_prefix<prefix="J">
+    signal contact ~ pin 1

@@ -1,0 +1,29 @@
+Ref,Part number,Catalog ID,Assembly,Per PCB,Board quantity,Assembly minimum,Loss,Fitted quantity,Priced quantity,Price USD,Line USD,Stock 2026-12-30 UTC,Status,Listing
+C1,CL10A106MA8NRNC,C96446,Basic,1,5,20,8,5,20,0.0225,0.4500,5853104,Sufficient,https://jlcpcb.com/partdetail/C96446
+"C2, C4, C11, C12, C14",CL05A105KA5NQNC,C52923,Basic,5,5,20,12,25,37,0.0039,0.1443,14830713,Sufficient,https://jlcpcb.com/partdetail/C52923
+C3,CC0402KRX7R8BB333,C326974,Extended,1,5,20,10,5,20,0.0044,0.0880,22731,Sufficient,https://jlcpcb.com/partdetail/C326974
+C5,GRM31CR61A107MEA8L,C883598,Extended,1,5,5,0,5,5,0.2509,1.2545,39397,Sufficient,https://jlcpcb.com/partdetail/C883598
+C6,CL10A475KO8NNNC,C19666,Basic,1,5,20,10,5,20,0.0114,0.2280,3408996,Sufficient,https://jlcpcb.com/partdetail/C19666
+"C7, C8, C9, C13",CL21A226MAQNNNE,C45783,Basic,4,5,5,4,20,24,0.0455,1.0920,4020689,Sufficient,https://jlcpcb.com/partdetail/C45783
+"D1, D2",PTVS5V5D1BLYL,C553450,Extended,2,5,5,4,10,14,0.0365,0.5110,361422,Sufficient,https://jlcpcb.com/partdetail/C553450
+D3,B5817WS,C114023,Extended,1,5,20,8,5,20,0.0243,0.4860,38578,Sufficient,https://jlcpcb.com/partdetail/C114023
+"F1, F2",JFC0402-1100FS,C136321,Extended,2,5,5,4,10,14,0.0526,0.7364,8113,Sufficient,https://jlcpcb.com/partdetail/C136321
+"L1, L2",STC201610-1R0MT,C22468829,Extended,2,5,5,6,10,16,0.04,0.6400,2917,Sufficient,https://jlcpcb.com/partdetail/C22468829
+Q1,CSD87313DMS,C2863848,Extended,1,5,0,0,5,5,1.0847,5.4235,929,Sufficient,https://jlcpcb.com/partdetail/C2863848
+R1,0402WGF5100TCE,C25123,Basic,1,5,20,12,5,20,0.0009,0.0180,2556614,Sufficient,https://jlcpcb.com/partdetail/C25123
+R2,ARG02BTC7321,C2684542,Extended,1,5,20,8,5,20,0.0238,0.4760,9970,Sufficient,https://jlcpcb.com/partdetail/C2684542
+"R3, R9",ARG02BTC1652,C2441158,Extended,2,5,20,8,10,20,0.022,0.4400,9998,Sufficient,https://jlcpcb.com/partdetail/C2441158
+"R4, R5",0402WGF1002TCE,C25744,Basic,2,5,20,15,10,25,0.0009,0.0225,34251728,Sufficient,https://jlcpcb.com/partdetail/C25744
+R6,0402WGF2001TCE,C4109,Basic,1,5,20,10,5,20,0.0018,0.0360,7703601,Sufficient,https://jlcpcb.com/partdetail/C4109
+R7,0603WAF2701T5E,C13167,Basic,1,5,20,10,5,20,0.0016,0.0320,939671,Sufficient,https://jlcpcb.com/partdetail/C13167
+R8,RT0402BRD0766K5L,C852884,Extended,1,5,20,8,5,20,0.0262,0.5240,19565,Sufficient,https://jlcpcb.com/partdetail/C852884
+R11,WSL2512R0500FEA,C413486,Extended,1,5,5,0,5,5,0.199,0.9950,32040,Sufficient,https://jlcpcb.com/partdetail/C413486
+R12,0402WGF1274TCE,C423247,Extended,1,5,20,10,5,20,0.0044,0.0880,9271,Sufficient,https://jlcpcb.com/partdetail/C423247
+R13,0402WGF1202TCE,C25752,Basic,1,5,20,15,5,20,0.0009,0.0180,1086602,Sufficient,https://jlcpcb.com/partdetail/C25752
+R14,0402WGF8203TCE,C67558,Extended,1,5,20,10,5,20,0.0012,0.0240,144009,Sufficient,https://jlcpcb.com/partdetail/C67558
+R15,0402WGF4023TCE,C25785,Extended,1,5,20,10,5,20,0.0012,0.0240,107802,Sufficient,https://jlcpcb.com/partdetail/C25785
+R16,0402WGF1005TCE,C26082,Promotional Extended,1,5,20,10,5,20,0.0012,0.0240,751947,Sufficient,https://jlcpcb.com/partdetail/C26082
+TH1,MF52A103F3950,C5439706,Manual,1,5,2,4,5,9,0.0459,0.4131,26406,Sufficient,https://jlcpcb.com/partdetail/C5439706
+U1,BQ24250RGER,C180432,Extended,1,5,0,0,5,5,2.4999,12.4995,528,Sufficient,https://jlcpcb.com/partdetail/C180432
+U2,BQ29700DSER,C183096,Extended,1,5,5,0,5,5,0.6397,3.1985,5043,Sufficient,https://jlcpcb.com/partdetail/C183096
+U3,TLV62569PDRLR,C398364,Extended,1,5,5,0,5,5,0.1615,0.8075,104,Sufficient,https://jlcpcb.com/partdetail/C398364

@@ -1,0 +1,21 @@
+# Local reference material and third-party model libraries
+/ref/
+/datasheets/*.pdf
+/datasheets/md/
+/datasheets/extracted/
+/sim/models/*.LIB
+/blender/shell.stl
+/blender/cover.stl
+/blender/*.blend
+*.blend1
+
+# Rebuild locally with your own printer profile
+*.gcode
+
+# Local build and editor state
+/hardware/ato/build/
+/hardware/ato/.ato/
+__pycache__/
+*.kicad_prl
+*.lck
+.DS_Store

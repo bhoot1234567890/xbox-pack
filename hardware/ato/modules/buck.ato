@@ -1,0 +1,65 @@
+#pragma experiment("TRAITS")
+#pragma experiment("INSTANCE_TRAITS")
+
+"""
+TLV62569P DRL, SLVSDG1C pp. 3, 6, 10: 0.6 V x (1 + 66.5k/16.5k) = 3.018 V. Always on, like a pair of AA cells.
+"""
+
+import ElectricPower
+import has_designator
+import has_net_name
+
+from "../parts/Pack_Custom/parts.ato" import IC_TLV62569P_C398364
+from "../parts/Package_SON/parts.ato" import TVS_PTVS5V5D1BL_C553450
+from "../parts/Pack_Custom/parts.ato" import L_2016_1uH_C22468829
+from "../parts/Capacitor_SMD/parts.ato" import C_0805_22uF_C45783
+from "../parts/Resistor_SMD/parts.ato" import R_0402_66k5_C852884
+from "../parts/Resistor_SMD/parts.ato" import R_0402_16k5_C2441158
+
+module Buck:
+    vin = new ElectricPower
+    vout = new ElectricPower
+
+    u3 = new IC_TLV62569P_C398364
+    d2 = new TVS_PTVS5V5D1BL_C553450
+    l2 = new L_2016_1uH_C22468829
+    c8 = new C_0805_22uF_C45783
+    c9 = new C_0805_22uF_C45783
+    r8 = new R_0402_66k5_C852884
+    r9 = new R_0402_16k5_C2441158
+
+    trait u3 has_designator<designator="U3">
+    trait d2 has_designator<designator="D2">
+    trait l2 has_designator<designator="L2">
+    trait c8 has_designator<designator="C8">
+    trait c9 has_designator<designator="C9">
+    trait r8 has_designator<designator="R8">
+    trait r9 has_designator<designator="R9">
+
+    signal sw
+    signal fb
+    trait sw has_net_name<name="BUCK_SW">
+    trait fb has_net_name<name="BUCK_FB">
+
+    vin.lv ~ vout.lv
+    vin.lv ~ u3.gnd
+
+    # PG is open per TI p. 3. EN is tied to the input.
+    vin.hv ~ u3.vin
+    vin.hv ~ u3.en
+    vin.hv ~ c8.p1
+    c8.p2 ~ vin.lv
+
+    sw ~ u3.sw
+    sw ~ l2.p1
+    l2.p2 ~ vout.hv
+    vout.hv ~ c9.p1
+    c9.p2 ~ vin.lv
+    vout.hv ~ d2.p1
+    d2.p2 ~ vin.lv
+
+    vout.hv ~ r8.p1
+    r8.p2 ~ fb
+    fb ~ u3.fb
+    fb ~ r9.p1
+    r9.p2 ~ vin.lv

@@ -1,0 +1,38 @@
+Rev 2B,Manufacturer part,JLCPCB,Reel,Fitted x100,Priced x100,USD per component,USD per lot,Stock 30 Dec 2026 UTC,Source
+C1,CL10A106MA8NRNC,C96446,Basic,100,108,0.0225,2.4300,5853104,https://jlcpcb.com/partdetail/C96446
+"C2, C4, C11, C12, C14",CL05A105KA5NQNC,C52923,Basic,500,512,0.0039,1.9968,14830713,https://jlcpcb.com/partdetail/C52923
+C3,CC0402KRX7R8BB333,C326974,Extended,100,110,0.0044,0.4840,22731,https://jlcpcb.com/partdetail/C326974
+C5,GRM31CR61A107MEA8L,C883598,Extended,100,100,0.1941,19.4100,39397,https://jlcpcb.com/partdetail/C883598
+C6,CL10A475KO8NNNC,C19666,Basic,100,110,0.0086,0.9460,3408996,https://jlcpcb.com/partdetail/C19666
+"C7, C8, C9, C13",CL21A226MAQNNNE,C45783,Basic,400,404,0.0367,14.8268,4020689,https://jlcpcb.com/partdetail/C45783
+"D1, D2",PTVS5V5D1BLYL,C553450,Extended,200,204,0.0285,5.8140,361422,https://jlcpcb.com/partdetail/C553450
+D3,B5817WS,C114023,Extended,100,108,0.0243,2.6244,38578,https://jlcpcb.com/partdetail/C114023
+"F1, F2",JFC0402-1100FS,C136321,Extended,200,204,0.0416,8.4864,8113,https://jlcpcb.com/partdetail/C136321
+"L1, L2",STC201610-1R0MT,C22468829,Extended,200,206,0.0316,6.5096,2917,https://jlcpcb.com/partdetail/C22468829
+Q1,CSD87313DMS,C2863848,Extended,100,100,0.7641,76.4100,929,https://jlcpcb.com/partdetail/C2863848
+R1,0402WGF5100TCE,C25123,Basic,100,112,0.0009,0.1008,2556614,https://jlcpcb.com/partdetail/C25123
+R2,ARG02BTC7321,C2684542,Extended,100,108,0.0238,2.5704,9970,https://jlcpcb.com/partdetail/C2684542
+"R3, R9",ARG02BTC1652,C2441158,Extended,200,208,0.022,4.5760,9998,https://jlcpcb.com/partdetail/C2441158
+"R4, R5",0402WGF1002TCE,C25744,Basic,200,215,0.0009,0.1935,34251728,https://jlcpcb.com/partdetail/C25744
+R6,0402WGF2001TCE,C4109,Basic,100,110,0.0018,0.1980,7703601,https://jlcpcb.com/partdetail/C4109
+R7,0603WAF2701T5E,C13167,Basic,100,110,0.0016,0.1760,939671,https://jlcpcb.com/partdetail/C13167
+R8,RT0402BRD0766K5L,C852884,Extended,100,108,0.0262,2.8296,19565,https://jlcpcb.com/partdetail/C852884
+R11,WSL2512R0500FEA,C413486,Extended,100,100,0.1543,15.4300,32040,https://jlcpcb.com/partdetail/C413486
+R12,0402WGF1274TCE,C423247,Extended,100,110,0.0044,0.4840,9271,https://jlcpcb.com/partdetail/C423247
+R13,0402WGF1202TCE,C25752,Basic,100,115,0.0009,0.1035,1086602,https://jlcpcb.com/partdetail/C25752
+R14,0402WGF8203TCE,C67558,Extended,100,110,0.0012,0.1320,144009,https://jlcpcb.com/partdetail/C67558
+R15,0402WGF4023TCE,C25785,Extended,100,110,0.0012,0.1320,107802,https://jlcpcb.com/partdetail/C25785
+R16,0402WGF1005TCE,C26082,Promotional Extended,100,110,0.0012,0.1320,751947,https://jlcpcb.com/partdetail/C26082
+TH1,MF52A103F3950,C5439706,Manual,100,104,0.0372,3.8688,26406,https://jlcpcb.com/partdetail/C5439706
+U1,BQ24250RGER,C180432,Extended,100,100,1.6034,160.3400,528,https://jlcpcb.com/partdetail/C180432
+U2,BQ29700DSER,C183096,Extended,100,100,0.3911,39.1100,5043,https://jlcpcb.com/partdetail/C183096
+U3,TLV62569PDRLR,C398364,Extended,100,100,0.1268,12.6800,104,https://jlcpcb.com/partdetail/C398364
+Parts total,28 MPNs including TH1,,,,,,382.9946,,
+PCB fabrication,Five 20-up frames,,,,,,14.80,,
+Setup and stencil,"Economic, one side",,,,,,9.71,,
+SMT loading,"17 x 3.07, R16 treated as promotional",,,,,,52.19,,
+SMT joints,117 x 100 x 0.0016,,,,,,18.72,,
+Manual TH1 allowance,3.58 + 200 x 0.0164,,,,,,6.86,,
+X-ray,400 pooled sites x 0.33,,,,,,132,,
+Estimated 100 main boards,"Before freight, import, special work or rejections",,,,,,617.2746,,
+USD per board,Assumes 100 usable units,,,,,,6.172746,,

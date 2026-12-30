@@ -1,0 +1,2112 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "d311b8e7-e3db-53b0-94fd-81249666ef98") (paper "A3")
+(title_block (title "Xbox Series 2x14500 battery pack") (rev "2") (comment 1 "Generated from hardware/ato. Do not edit by hand."))
+(lib_symbols (symbol "xbox-pack:BQ24250RGE" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 16.24 0) (effects (font (size 1.27 1.27))))(property "Value" "BQ24250RGE" (at 0 -16.24 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "BQ24250RGE_0_1" (rectangle (start -20.32 15.24) (end 20.32 -15.24) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "BQ24250RGE_1_1" (pin power_in line (at -22.86 12.7 0) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27))))) (pin passive line (at -22.86 10.16 0) (length 2.54) (name "PMID" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27))))) (pin input line (at -22.86 7.62 0) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -22.86 5.08 0) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin input line (at -22.86 2.54 0) (length 2.54) (name "ISET" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin input line (at -22.86 0 0) (length 2.54) (name "~{CE}" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin input line (at -22.86 -2.54 0) (length 2.54) (name "EN1" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -22.86 -5.08 0) (length 2.54) (name "EN2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -22.86 -7.62 0) (length 2.54) (name "ILIM" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27))))) (pin input line (at -22.86 -10.16 0) (length 2.54) (name "VDPM" (effects (font (size 1.27 1.27)))) (number "23" (effects (font (size 1.27 1.27))))) (pin output line (at 22.86 12.7 180) (length 2.54) (name "SW" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27))))) (pin passive line (at 22.86 10.16 180) (length 2.54) (name "SW" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27))))) (pin passive line (at 22.86 7.62 180) (length 2.54) (name "BOOT" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27))))) (pin power_out line (at 22.86 5.08 180) (length 2.54) (name "SYS" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27))))) (pin passive line (at 22.86 2.54 180) (length 2.54) (name "SYS" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 22.86 0 180) (length 2.54) (name "BAT" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27))))) (pin passive line (at 22.86 -2.54 180) (length 2.54) (name "BAT" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27))))) (pin power_out line (at 22.86 -5.08 180) (length 2.54) (name "LDO" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27))))) (pin input line (at 22.86 -7.62 180) (length 2.54) (name "TS" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 22.86 -10.16 180) (length 2.54) (name "STAT" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 22.86 -12.7 180) (length 2.54) (name "INT" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin power_in line (at -5.08 -17.78 90) (length 2.54) (name "AGND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin power_in line (at -2.54 -17.78 90) (length 2.54) (name "PGND" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 -17.78 90) (length 2.54) (name "PGND" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27))))) (pin power_in line (at 2.54 -17.78 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "25" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C_Small"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 1.778 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Small"
+			(at 0.254 -2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "capacitor cap"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Small_0_1"
+			(polyline
+				(pts
+					(xy -1.524 0.508) (xy 1.524 0.508)
+				)
+				(stroke
+					(width 0.3048)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -0.508) (xy 1.524 -0.508)
+				)
+				(stroke
+					(width 0.3302)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_Small_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_TVS"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode TVS thyrector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_TVS_0_1"
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_TVS_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R_Small"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "R_Small"
+			(at 1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_Small_0_1"
+			(rectangle
+				(start -0.762 1.778)
+				(end 0.762 -1.778)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_Small_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.762)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:L_Small"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "L"
+			(at 0.762 1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "L_Small"
+			(at 0.762 -1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor, small symbol"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "inductor choke coil reactor magnetic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "L_Small_0_1"
+			(arc
+				(start 0 2.032)
+				(mid 0.5058 1.524)
+				(end 0 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 1.016)
+				(mid 0.5058 0.508)
+				(end 0 0)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 0)
+				(mid 0.5058 -0.508)
+				(end 0 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -1.016)
+				(mid 0.5058 -1.524)
+				(end 0 -2.032)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "L_Small_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.508)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.508)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:Thermistor_NTC"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TH"
+			(at -4.445 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Thermistor_NTC"
+			(at 3.175 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Temperature dependent resistor, negative temperature coefficient"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "thermistor NTC resistor sensor RTD"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_* RV_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Thermistor_NTC_0_1"
+			(arc
+				(start -3.175 2.413)
+				(mid -3.0506 2.3165)
+				(end -3.048 2.159)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.048 2.794)
+				(mid -2.9736 2.9736)
+				(end -2.794 3.048)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.794 3.048)
+				(mid -2.6144 2.9736)
+				(end -2.54 2.794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.794 2.54)
+				(mid -2.9736 2.6144)
+				(end -3.048 2.794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.794 1.905)
+				(mid -2.9736 1.9794)
+				(end -3.048 2.159)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.54 2.159)
+				(mid -2.6144 1.9794)
+				(end -2.794 1.905)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.159 2.794)
+				(mid -2.434 2.5608)
+				(end -2.794 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 2.159) (xy -2.54 2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -3.683) (xy -2.54 -1.397) (xy -2.794 -2.159) (xy -2.286 -2.159) (xy -2.54 -1.397) (xy -2.54 -1.651)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.54) (xy -1.778 1.524) (xy 1.778 -1.524) (xy 1.778 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -1.397) (xy -1.778 -3.683) (xy -2.032 -2.921) (xy -1.524 -2.921) (xy -1.778 -3.683)
+					(xy -1.778 -3.429)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.016 2.54)
+				(end 1.016 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Thermistor_NTC_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:Fuse_Small"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse_Small"
+			(at 0 1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse, small symbol"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*Fuse*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fuse_Small_0_1"
+			(rectangle
+				(start -1.27 0.508)
+				(end 1.27 -0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fuse_Small_1_1"
+			(pin passive line
+				(at -2.54 0 0)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 0 180)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "xbox-pack:BQ29700DSE" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 6.08 0) (effects (font (size 1.27 1.27))))(property "Value" "BQ29700DSE" (at 0 -6.08 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "BQ29700DSE_0_1" (rectangle (start -12.7 5.08) (end 12.7 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "BQ29700DSE_1_1" (pin input line (at -15.24 2.54 0) (length 2.54) (name "BAT" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin input line (at -15.24 0 0) (length 2.54) (name "V-" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin output line (at 15.24 2.54 180) (length 2.54) (name "DOUT" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin output line (at 15.24 0 180) (length 2.54) (name "COUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin no_connect line (at 15.24 -2.54 180) (length 2.54) (name "NC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 -7.62 90) (length 2.54) (name "VSS" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "xbox-pack:CSD87313DMS" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "Q" (at 0 6.08 0) (effects (font (size 1.27 1.27))))(property "Value" "CSD87313DMS" (at 0 -6.08 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "CSD87313DMS_0_1" (rectangle (start -12.7 5.08) (end 12.7 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "CSD87313DMS_1_1" (pin input line (at -15.24 2.54 0) (length 2.54) (name "G1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.24 0 0) (length 2.54) (name "S1" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.24 -2.54 0) (length 2.54) (name "S1" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin input line (at 15.24 2.54 180) (length 2.54) (name "G2" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.24 0 180) (length 2.54) (name "S2" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.24 -2.54 180) (length 2.54) (name "S2" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at -2.54 7.62 270) (length 2.54) (name "D" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 7.62 270) (length 2.54) (name "D" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "Device:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "xbox-pack:TLV62569PDRL" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 6.08 0) (effects (font (size 1.27 1.27))))(property "Value" "TLV62569PDRL" (at 0 -6.08 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "TLV62569PDRL_0_1" (rectangle (start -12.7 5.08) (end 12.7 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "TLV62569PDRL_1_1" (pin power_in line (at -15.24 2.54 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -15.24 0 0) (length 2.54) (name "EN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin output line (at 15.24 2.54 180) (length 2.54) (name "SW" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at 15.24 0 180) (length 2.54) (name "FB" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 15.24 -2.54 180) (length 2.54) (name "PG" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "Jumper:SolderJumper_2_Open"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "JP"
+			(at 0 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "solder jumper SPST"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SolderJumper*Open*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SolderJumper_2_Open_0_1"
+			(polyline
+				(pts
+					(xy -0.254 1.016) (xy -0.254 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.254 -1.016)
+				(mid -1.2656 0)
+				(end -0.254 1.016)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 0.254 1.016)
+				(mid 1.2656 0)
+				(end 0.254 -1.016)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 1.016) (xy 0.254 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SolderJumper_2_Open_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 3.81)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol (lib_id "xbox-pack:BQ24250RGE") (at 101.6 53.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3a387812-2c21-5571-a476-8effb992aa50") (property "Reference" "U1" (at 81.28 36.5 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "BQ24250RGER" (at 104.8 70.38 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_DFN_QFN:Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm" (at 101.6 53.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/BQ24250.pdf" (at 101.6 53.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 101.6 53.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "BQ24250RGER" (at 101.6 53.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Texas Instruments" (at 101.6 53.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C180432" (at 101.6 53.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "19" (uuid "9fe4a39b-0354-592e-a33c-83f693f5157c")) (pin "20" (uuid "061f5131-85ba-5431-9e7b-cb0ec6b2ce36")) (pin "6" (uuid "13ad41fc-b207-5956-906f-63fd5e3540a7")) (pin "5" (uuid "e4b5d80e-7090-5c5d-8c38-92cffdb3b12a")) (pin "10" (uuid "85147232-b55f-51ed-b118-7dfd622c0f83")) (pin "1" (uuid "5df46091-ae3c-5f63-8c24-1002ec7c2587")) (pin "2" (uuid "22370110-71d7-5617-bac0-367e37d3961d")) (pin "3" (uuid "cc8ebb88-7bbc-552e-9a6d-d0c1a9786af8")) (pin "22" (uuid "3dba92cc-569e-5aa9-81d6-d95b5e5128a6")) (pin "23" (uuid "3e9f52bc-cf13-501d-9de2-638a0cebe10f")) (pin "17" (uuid "768567b5-1c6e-57b0-86af-6023e536f39f")) (pin "18" (uuid "06c9ab6b-e70a-524e-849a-42d49be9776e")) (pin "21" (uuid "52c093ad-d33a-553a-878a-693a6d24faa9")) (pin "13" (uuid "aa14fede-2b8f-5712-b53c-a6f78b1b4a51")) (pin "14" (uuid "be3c26c5-f121-55c1-9a4f-c5ea5182d866")) (pin "11" (uuid "1905b0b5-bd7d-5422-b371-4971503abf93")) (pin "12" (uuid "4f26e3b4-4277-54f4-8a74-10e16ce27eea")) (pin "24" (uuid "7e61073d-78ba-531e-a5b7-2c1164e61283")) (pin "9" (uuid "6dbfe9ab-f50c-561d-b456-d77f1b061173")) (pin "7" (uuid "a1f0d108-31a7-5be8-a929-525f85d886cf")) (pin "8" (uuid "916fcad3-80ef-506b-a828-ba61d3338d9e")) (pin "4" (uuid "d95bee47-0d0f-5658-8d93-dbb68258c067")) (pin "15" (uuid "4d809601-ef0a-556e-8803-a4cbfa4ad228")) (pin "16" (uuid "78c8f6ab-b7fb-5c71-bdb9-c385dcf7c633")) (pin "25" (uuid "e37be0d9-2315-5aa6-917e-637cda87d033")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "U1") (unit 1)))))
+(no_connect (at 124.46 66.04) (uuid "18b8f3b4-1dea-5dd5-a3bf-2f47ceb924bd"))
+(wire (pts (xy 78.74 40.64) (xy 76.2 40.64)) (stroke (width 0) (type default)) (uuid "8a417412-9c04-5e54-b116-28c24abed9c8"))
+(label "CTRL_5V" (at 76.2 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b9fd2131-9276-5489-b860-6604532aa811"))
+(wire (pts (xy 78.74 43.18) (xy 76.2 43.18)) (stroke (width 0) (type default)) (uuid "b59f4994-b6b7-51b9-8ef5-b916e538edbd"))
+(label "CHG_PMID" (at 76.2 43.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "10b91bd4-ee43-523d-ba7c-d72a47e2db79"))
+(wire (pts (xy 78.74 45.72) (xy 76.2 45.72)) (stroke (width 0) (type default)) (uuid "7da54f7f-307b-5a1f-8c6b-a02283501157"))
+(label "CHG_SCL" (at 76.2 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "67d229d3-14c3-5e07-8f04-24d0c476b72b"))
+(wire (pts (xy 78.74 48.26) (xy 76.2 48.26)) (stroke (width 0) (type default)) (uuid "3f151bc6-b884-5757-91f0-584f0a414cbf"))
+(label "CHG_SDA" (at 76.2 48.26 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "52cea647-f441-59d6-97ed-9b8597e7c786"))
+(wire (pts (xy 78.74 50.8) (xy 76.2 50.8)) (stroke (width 0) (type default)) (uuid "0764ad34-9510-5473-b2cb-72181206e2e9"))
+(label "CHG_ISET" (at 76.2 50.8 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "5a29b734-5056-55b5-94b8-2d932757fcda"))
+(wire (pts (xy 78.74 53.34) (xy 76.2 53.34)) (stroke (width 0) (type default)) (uuid "03087653-6123-5168-9bc5-02c0828a36ae"))
+(wire (pts (xy 78.74 55.88) (xy 76.2 55.88)) (stroke (width 0) (type default)) (uuid "01847062-3e65-5b81-b01f-3922eb55a879"))
+(wire (pts (xy 78.74 58.42) (xy 76.2 58.42)) (stroke (width 0) (type default)) (uuid "3b9d6402-80c5-5584-b88b-e4d139feeb80"))
+(wire (pts (xy 78.74 60.96) (xy 76.2 60.96)) (stroke (width 0) (type default)) (uuid "2ff49b18-014f-5e79-8758-927f0cda93ed"))
+(wire (pts (xy 78.74 63.5) (xy 76.2 63.5)) (stroke (width 0) (type default)) (uuid "883e53e8-5ad5-59f9-8db2-e0d327584fc4"))
+(wire (pts (xy 76.2 53.34) (xy 76.2 55.88)) (stroke (width 0) (type default)) (uuid "0c050f8b-0464-51a0-8fb0-cf06da87a47b"))
+(wire (pts (xy 76.2 55.88) (xy 76.2 58.42)) (stroke (width 0) (type default)) (uuid "f528128e-7536-51e7-8e09-40cd6044647d"))
+(wire (pts (xy 76.2 58.42) (xy 76.2 60.96)) (stroke (width 0) (type default)) (uuid "eae8da38-95c4-585b-ac40-05c19911b3b4"))
+(wire (pts (xy 76.2 60.96) (xy 76.2 63.5)) (stroke (width 0) (type default)) (uuid "46e55ff7-d304-56dd-8706-ee49c2c95332"))
+(junction (at 76.2 55.88) (diameter 0) (color 0 0 0 0) (uuid "dbc756a1-d8f4-58a5-b6fe-256a46268d6f"))
+(junction (at 76.2 58.42) (diameter 0) (color 0 0 0 0) (uuid "06758707-b310-57d6-a17e-98d058cf2e7c"))
+(junction (at 76.2 60.96) (diameter 0) (color 0 0 0 0) (uuid "bae9d94e-4bc6-5d7a-b875-a09ec8241ac7"))
+(wire (pts (xy 76.2 63.5) (xy 76.2 66.04)) (stroke (width 0) (type default)) (uuid "3615bd65-5cb8-597d-892b-afd2b8f31c98"))
+(junction (at 76.2 63.5) (diameter 0) (color 0 0 0 0) (uuid "413d7fc5-46de-5b8e-b872-acaa2de26e31"))
+(symbol (lib_id "power:GND") (at 76.2 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e95681ef-0fb0-5182-af61-a761876f0871") (property "Reference" "#PWR01" (at 76.2 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 74.3 69.84 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "237e9b34-c714-5ec0-b0dc-3f0db66ffe8e")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR01") (unit 1)))))
+(wire (pts (xy 124.46 40.64) (xy 127 40.64)) (stroke (width 0) (type default)) (uuid "d1634ad4-e030-5cdf-a06d-4b68ac72654b"))
+(wire (pts (xy 124.46 43.18) (xy 127 43.18)) (stroke (width 0) (type default)) (uuid "68658709-efeb-5e4b-bb74-38abe137ac32"))
+(wire (pts (xy 127 40.64) (xy 127 43.18)) (stroke (width 0) (type default)) (uuid "bcd10021-17c6-582c-b918-e3fa56dbaa53"))
+(label "CHG_SW" (at 127 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8e5656cf-b734-5db8-9fe0-0ee41a2d5f58"))
+(wire (pts (xy 124.46 45.72) (xy 127 45.72)) (stroke (width 0) (type default)) (uuid "ba49c769-6f1c-5971-b6a8-b05227971a5a"))
+(label "CHG_BOOT" (at 127 45.72 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4efc8b1a-e53d-592b-9d19-5c8a9266fcda"))
+(wire (pts (xy 124.46 48.26) (xy 127 48.26)) (stroke (width 0) (type default)) (uuid "5187d74f-fe57-5270-ac62-6188f2991951"))
+(wire (pts (xy 124.46 50.8) (xy 127 50.8)) (stroke (width 0) (type default)) (uuid "fc9c212c-1936-53fe-8dbc-41c89edc2797"))
+(wire (pts (xy 127 48.26) (xy 127 50.8)) (stroke (width 0) (type default)) (uuid "ad3203f3-47ab-54ab-91dc-c22add5cd0fd"))
+(label "VSYS" (at 127 48.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e6430bca-3b9d-564c-a263-ebe20c252e3b"))
+(wire (pts (xy 124.46 53.34) (xy 127 53.34)) (stroke (width 0) (type default)) (uuid "dc66c339-ddcc-5e15-a300-2f9242d9e2fa"))
+(wire (pts (xy 124.46 55.88) (xy 127 55.88)) (stroke (width 0) (type default)) (uuid "485cb429-d725-565b-bee8-225fc2746422"))
+(wire (pts (xy 127 53.34) (xy 127 55.88)) (stroke (width 0) (type default)) (uuid "1d1fd459-aea2-54ad-91ff-c7cdc95a1ccc"))
+(label "VBAT" (at 127 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22abcba1-f1ca-51eb-adcb-0df795dceb1f"))
+(wire (pts (xy 124.46 58.42) (xy 127 58.42)) (stroke (width 0) (type default)) (uuid "e31e2c10-3a16-5ae9-adfb-6a876a90c601"))
+(label "CHG_LDO" (at 127 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d7363711-df72-500c-95cd-08b601fb257d"))
+(wire (pts (xy 124.46 60.96) (xy 127 60.96)) (stroke (width 0) (type default)) (uuid "49375535-e72d-573a-a612-7ca48ed808b9"))
+(label "CHG_TS" (at 127 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "99cb49f5-9c1a-50f9-ba8d-4974a3712237"))
+(wire (pts (xy 124.46 63.5) (xy 127 63.5)) (stroke (width 0) (type default)) (uuid "f80c7ab4-61b4-5046-a15d-86a7e4f9c6aa"))
+(label "CHG_STAT" (at 127 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "68bc86dd-68be-5332-8bf7-315f55b6af38"))
+(wire (pts (xy 96.52 71.12) (xy 96.52 73.66)) (stroke (width 0) (type default)) (uuid "b2ca53c5-19c8-58de-9afb-76fae0f2a7f3"))
+(wire (pts (xy 99.06 71.12) (xy 99.06 73.66)) (stroke (width 0) (type default)) (uuid "58d81e86-f7a7-5223-a30d-0909fb6a5e32"))
+(wire (pts (xy 101.6 71.12) (xy 101.6 73.66)) (stroke (width 0) (type default)) (uuid "c46bb170-7b63-57b8-a826-dc5a964fcbf2"))
+(wire (pts (xy 104.14 71.12) (xy 104.14 73.66)) (stroke (width 0) (type default)) (uuid "96b42db6-d9aa-5af9-ac2b-d9d63f7d64a4"))
+(wire (pts (xy 96.52 73.66) (xy 99.06 73.66)) (stroke (width 0) (type default)) (uuid "49d7b841-1d67-5b4b-90eb-80fefc852c12"))
+(wire (pts (xy 99.06 73.66) (xy 101.6 73.66)) (stroke (width 0) (type default)) (uuid "1b2dffd1-acd3-5e5f-a5ce-b4af5c1ee30c"))
+(wire (pts (xy 101.6 73.66) (xy 104.14 73.66)) (stroke (width 0) (type default)) (uuid "61842b0e-b2d2-55fc-861f-6270c11c37f9"))
+(junction (at 99.06 73.66) (diameter 0) (color 0 0 0 0) (uuid "247650b0-f529-5b58-9711-5f937fa30318"))
+(junction (at 101.6 73.66) (diameter 0) (color 0 0 0 0) (uuid "4c9faf99-e765-5bcd-9a35-548a28012263"))
+(symbol (lib_id "power:GND") (at 104.14 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7467fbd2-5679-5dd8-bbff-4a30f0703941") (property "Reference" "#PWR02" (at 104.14 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 102.24 77.46 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "5faf904c-9b07-5cc5-b612-d10528f9160d")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR02") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 254 172.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "c06b79ea-97a7-54d6-bc34-cce4fe7a0f39") (property "Reference" "J5" (at 256.2 169.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "5V" (at 256.2 171.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm" (at 254 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 254 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 254 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "97dbc559-c5e6-586c-82d5-a49cbe7a409f")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J5") (unit 1)))))
+(wire (pts (xy 254 172.72) (xy 254 175.26)) (stroke (width 0) (type default)) (uuid "194242ec-4fb5-52d8-b2b9-36b60063831c"))
+(label "CTRL_5V" (at 254 175.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6f51cba7-26be-55a3-b77a-456c3c601296"))
+(symbol (lib_id "Device:C_Small") (at 22.86 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d729dff8-4f31-5b48-8ac1-8eff412f12b3") (property "Reference" "C1" (at 25.26 105.58 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10uF 25V X5R" (at 25.26 107.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 22.86 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL10A106MA8NRNC.pdf" (at 22.86 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 22.86 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL10A106MA8NRNC" (at 22.86 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 22.86 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C96446" (at 22.86 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "b948294c-6b73-5fdc-9b03-feae54afdea5")) (pin "2" (uuid "d6172460-d4c4-5998-8c54-86d57785ecc0")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C1") (unit 1)))))
+(wire (pts (xy 22.86 104.14) (xy 22.86 101.6)) (stroke (width 0) (type default)) (uuid "76b93cef-ccfb-5352-96ef-12969344a2c5"))
+(label "CTRL_5V" (at 22.86 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fa116bdb-ee49-5b80-9e00-88e2acef489a"))
+(wire (pts (xy 22.86 109.22) (xy 22.86 111.76)) (stroke (width 0) (type default)) (uuid "74038573-77ea-55a5-97fe-bb8c54761055"))
+(symbol (lib_id "power:GND") (at 22.86 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7bacaa6b-d02e-57c6-9524-08e1d23aae2c") (property "Reference" "#PWR03" (at 22.86 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 20.96 115.56 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "4d2c0dc6-1e04-5323-b42a-e1bc728ced06")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR03") (unit 1)))))
+(symbol (lib_id "Device:D_TVS") (at 48.26 106.68 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "341190ec-8223-58fe-8b72-843e6b1698ab") (property "Reference" "D1" (at 50.66 105.58 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PTVS5V5D1BLYL" (at 50.66 107.78 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_SON:Nexperia_SOD882" (at 48.26 106.68 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/PTVS5V5D1BL.pdf" (at 48.26 106.68 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 48.26 106.68 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "PTVS5V5D1BLYL" (at 48.26 106.68 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Nexperia" (at 48.26 106.68 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C553450" (at 48.26 106.68 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "79c024bc-ea07-5614-87fc-3ff81d4b9d01")) (pin "2" (uuid "2db3d144-3a85-53c0-b60b-3923f4f31f19")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "D1") (unit 1)))))
+(wire (pts (xy 48.26 102.87) (xy 48.26 100.33)) (stroke (width 0) (type default)) (uuid "ee5e4e11-f03a-5055-80da-9d86336471f0"))
+(label "CTRL_5V" (at 48.26 100.33 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9b949970-3800-5a0d-bc3f-2b96f5ada379"))
+(wire (pts (xy 48.26 110.49) (xy 48.26 113.03)) (stroke (width 0) (type default)) (uuid "2f6d7007-06fe-56d5-84be-075af5738f96"))
+(symbol (lib_id "power:GND") (at 48.26 113.03 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d4f6d9f5-3745-5d76-b9d5-d2d6f238b7be") (property "Reference" "#PWR04" (at 48.26 113.03 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 46.36 116.83 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "1d62e7ea-4fa6-58da-96c4-86bb519580c3")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR04") (unit 1)))))
+(symbol (lib_id "Device:C_Small") (at 78.74 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7ca7f653-70df-5e7d-8ba8-b5ec20bca451") (property "Reference" "C2" (at 81.14 105.58 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1uF 25V X5R" (at 81.14 107.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 78.74 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 78.74 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 78.74 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL05A105KA5NQNC" (at 78.74 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 78.74 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C52923" (at 78.74 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "1e0ebb7e-2dbf-5974-9c52-bf6c3c12d49b")) (pin "2" (uuid "9fae291d-8475-5ff4-8c17-bc3fa3470690")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C2") (unit 1)))))
+(wire (pts (xy 78.74 104.14) (xy 78.74 101.6)) (stroke (width 0) (type default)) (uuid "3716f89d-896c-56a3-9c8e-b0e90396c028"))
+(label "CHG_PMID" (at 78.74 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "742e3663-7d24-5f4a-a504-4d64a19ee8ae"))
+(wire (pts (xy 78.74 109.22) (xy 78.74 111.76)) (stroke (width 0) (type default)) (uuid "0beaaa34-f3c2-5962-856c-ff1df568316c"))
+(symbol (lib_id "power:GND") (at 78.74 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9d5940f2-51ff-5e14-89df-42ccc5150f9e") (property "Reference" "#PWR05" (at 78.74 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 76.84 115.56 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "ce6ea05e-aaf3-5b09-b4b4-e804787a569a")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR05") (unit 1)))))
+(symbol (lib_id "Device:R_Small") (at 104.14 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "18c9c14e-1410-5605-b5e0-5579ea434dd0") (property "Reference" "R1" (at 106.54 105.58 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "510R 1%" (at 106.54 107.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 104.14 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/UNI-ROYAL-0402.pdf" (at 104.14 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 104.14 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF5100TCE" (at 104.14 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 104.14 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C25123" (at 104.14 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "fa83598b-8044-53d8-88cb-0a8484366cf2")) (pin "2" (uuid "2cdea7fc-a094-5d70-a414-83cd1e332554")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R1") (unit 1)))))
+(wire (pts (xy 104.14 104.14) (xy 104.14 101.6)) (stroke (width 0) (type default)) (uuid "52086614-1792-5d69-952c-2a69fb6e98e1"))
+(label "CHG_ISET" (at 104.14 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "76ccc955-b5b2-579f-b3a0-d2d9f7de662a"))
+(wire (pts (xy 104.14 109.22) (xy 104.14 111.76)) (stroke (width 0) (type default)) (uuid "d2ebb40b-1610-582f-8494-e0fc9902c477"))
+(symbol (lib_id "power:GND") (at 104.14 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "93d75177-c2dd-5dd5-810c-375779c66a45") (property "Reference" "#PWR06" (at 104.14 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 102.24 115.56 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "5632aeb0-2e98-5108-adad-9cfda466203b")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR06") (unit 1)))))
+(symbol (lib_id "Device:L_Small") (at 152.4 33.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f29126a-8857-5962-94b5-1d6f94d7cdc7") (property "Reference" "L1" (at 154.8 31.92 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1uH" (at 154.8 34.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Pack_Custom:L_STC201610" (at 152.4 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/STC201610.pdf" (at 152.4 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 152.4 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "STC201610-1R0MT" (at 152.4 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "LanTu Micro" (at 152.4 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C22468829" (at 152.4 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "e6c5bb8c-3abd-5897-bda1-d8bd17ac6f63")) (pin "2" (uuid "fedd5ecf-155e-5d1c-b38d-41698548157e")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "L1") (unit 1)))))
+(wire (pts (xy 152.4 30.48) (xy 152.4 27.94)) (stroke (width 0) (type default)) (uuid "92262c35-7eac-524f-859e-2f05f94c1809"))
+(label "CHG_SW" (at 152.4 27.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "001298e5-ca59-51aa-8ddf-9cae631e7b2f"))
+(wire (pts (xy 152.4 35.56) (xy 152.4 38.1)) (stroke (width 0) (type default)) (uuid "351090b1-5c5e-54f2-876b-2c321602136f"))
+(label "VSYS" (at 152.4 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "08858bd1-3807-5a39-833f-b1b41ff978e1"))
+(symbol (lib_id "Device:C_Small") (at 172.72 33.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "72b99d15-f91c-5363-8813-d57585b8608f") (property "Reference" "C3" (at 175.12 31.92 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "33nF 25V X7R" (at 175.12 34.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 172.72 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 172.72 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 172.72 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CC0402KRX7R8BB333" (at 172.72 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "YAGEO" (at 172.72 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C326974" (at 172.72 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "c5c6f5dd-c7b3-5627-b927-398a27e06aa0")) (pin "2" (uuid "f4559078-c718-5ef0-aca9-cb6f061cc0db")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C3") (unit 1)))))
+(wire (pts (xy 172.72 30.48) (xy 172.72 27.94)) (stroke (width 0) (type default)) (uuid "7669cd67-2617-57f1-a5b3-e278fc5900b7"))
+(label "CHG_BOOT" (at 172.72 27.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "19d40d28-5e86-59fe-ab12-f61d8f23086d"))
+(wire (pts (xy 172.72 35.56) (xy 172.72 38.1)) (stroke (width 0) (type default)) (uuid "41f01fd7-4775-5d3a-852a-5f285f68b19d"))
+(label "CHG_SW" (at 172.72 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1aab3eab-320e-5886-ae3f-7a74c3f132e0"))
+(symbol (lib_id "Device:C_Small") (at 193.04 33.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac7e4151-fea2-5879-9bb4-620232385eb4") (property "Reference" "C5" (at 195.44 31.92 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100uF 10V X5R" (at 195.44 34.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_Murata_GRM31_1206" (at 193.04 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/GRM31CR61A107MEA8L.pdf" (at 193.04 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 193.04 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "GRM31CR61A107MEA8L" (at 193.04 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Murata" (at 193.04 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C883598" (at 193.04 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "588af1af-20fe-5d91-8ec6-889ebaf43290")) (pin "2" (uuid "41a992ef-d652-5ffd-8e4d-5da093067763")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C5") (unit 1)))))
+(wire (pts (xy 193.04 30.48) (xy 193.04 27.94)) (stroke (width 0) (type default)) (uuid "75b99c24-435f-5b38-a87d-91d3f5e6b370"))
+(label "VSYS" (at 193.04 27.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "012cccd2-dfa4-56fe-b3a0-f41711b15792"))
+(wire (pts (xy 193.04 35.56) (xy 193.04 38.1)) (stroke (width 0) (type default)) (uuid "5c7d85ed-0891-5bc1-af90-eebdf47c30f7"))
+(symbol (lib_id "power:GND") (at 193.04 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "aefe25ab-2cb9-59b2-983f-d2ebfc7baef3") (property "Reference" "#PWR07" (at 193.04 38.1 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 191.14 41.9 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "b1abb29d-6c69-50cd-903c-c4574ae16ad0")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR07") (unit 1)))))
+(symbol (lib_id "Device:C_Small") (at 213.36 33.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4cb1353c-b5ae-5d4e-bc8f-96de4a5e3ef0") (property "Reference" "C6" (at 215.76 31.92 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "4.7uF 16V X5R" (at 215.76 34.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 213.36 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 213.36 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 213.36 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL10A475KO8NNNC" (at 213.36 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 213.36 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C19666" (at 213.36 33.02 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "834a4ce6-50d6-5a75-80d8-7e2c08377a06")) (pin "2" (uuid "ae40092e-a90b-5655-a678-410c627ef7ec")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C6") (unit 1)))))
+(wire (pts (xy 213.36 30.48) (xy 213.36 27.94)) (stroke (width 0) (type default)) (uuid "ef73c162-0787-5959-b640-def4c308ec41"))
+(label "VBAT" (at 213.36 27.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6c7b24af-bba5-5e43-98b7-4167cab5c233"))
+(wire (pts (xy 213.36 35.56) (xy 213.36 38.1)) (stroke (width 0) (type default)) (uuid "d8797705-6e69-5daa-be69-af6ff0a4ce15"))
+(symbol (lib_id "power:GND") (at 213.36 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6415e05d-7fd7-5b9e-bfb2-5849caab87a0") (property "Reference" "#PWR08" (at 213.36 38.1 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 211.46 41.9 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "9b2aaed4-9ecf-50da-8f67-a2118ee25cd9")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR08") (unit 1)))))
+(symbol (lib_id "Device:C_Small") (at 152.4 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b4e63144-b917-5bf6-a4bc-45201160f379") (property "Reference" "C4" (at 154.8 70.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1uF 25V X5R" (at 154.8 72.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 152.4 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 152.4 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 152.4 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL05A105KA5NQNC" (at 152.4 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 152.4 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C52923" (at 152.4 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "894af52e-01a6-5f2d-a5b6-5c6ed67c95b9")) (pin "2" (uuid "7eeb8d8e-cd19-5beb-b5c1-dccad56b624a")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C4") (unit 1)))))
+(wire (pts (xy 152.4 68.58) (xy 152.4 66.04)) (stroke (width 0) (type default)) (uuid "f6d04ac8-2dc8-5f5b-b1ab-6baad072c926"))
+(label "CHG_LDO" (at 152.4 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "df6d9f17-3b46-5435-b34c-e395561e8068"))
+(wire (pts (xy 152.4 73.66) (xy 152.4 76.2)) (stroke (width 0) (type default)) (uuid "02ba4954-5fff-51c7-864b-d47c5009e67b"))
+(symbol (lib_id "power:GND") (at 152.4 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "baa28456-7514-5c1f-91c5-fbf0b332eaac") (property "Reference" "#PWR09" (at 152.4 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 150.5 80 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "43fb73b3-9230-5bc7-9f21-7010b71df809")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR09") (unit 1)))))
+(symbol (lib_id "Device:R_Small") (at 172.72 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4df0ac4e-04f7-5220-a859-12b67cf851b3") (property "Reference" "R2" (at 175.12 70.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "7.32k 0.1%" (at 175.12 72.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 172.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/Viking-ARG.pdf" (at 172.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 172.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "ARG02BTC7321" (at 172.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Viking Tech" (at 172.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C2684542" (at 172.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "aefa1dbf-ff37-5b5c-9fb5-f3081100e30f")) (pin "2" (uuid "95a1c29f-9601-5c23-bc05-c4aa052f2277")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R2") (unit 1)))))
+(wire (pts (xy 172.72 68.58) (xy 172.72 66.04)) (stroke (width 0) (type default)) (uuid "1ed57af2-4856-558f-8cc0-b1cb0b42ff7f"))
+(label "CHG_LDO" (at 172.72 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "06f56f68-b461-59d6-a1aa-2c06dadfc15d"))
+(wire (pts (xy 172.72 73.66) (xy 172.72 76.2)) (stroke (width 0) (type default)) (uuid "6cf775ae-dc55-5abe-867a-6a0d7e35d8b3"))
+(label "CHG_TS" (at 172.72 76.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a205161a-272a-5c8e-b1c4-ccfe9431c8c2"))
+(symbol (lib_id "Device:R_Small") (at 193.04 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "00114b68-45cb-5de1-9140-9b106fded815") (property "Reference" "R3" (at 195.44 70.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "16.5k 0.1%" (at 195.44 72.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 193.04 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/Viking-ARG.pdf" (at 193.04 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 193.04 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "ARG02BTC1652" (at 193.04 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Viking Tech" (at 193.04 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C2441158" (at 193.04 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "306c8c8d-4bb4-532e-8a7c-09e6118077d5")) (pin "2" (uuid "8adb7a8c-8e74-5476-baec-4da5c16d407a")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R3") (unit 1)))))
+(wire (pts (xy 193.04 68.58) (xy 193.04 66.04)) (stroke (width 0) (type default)) (uuid "0a5f1029-f0c4-5f12-bd50-cbbb9374df3b"))
+(label "CHG_TS" (at 193.04 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8639cf03-8388-54a7-9ad2-773b8835b184"))
+(wire (pts (xy 193.04 73.66) (xy 193.04 76.2)) (stroke (width 0) (type default)) (uuid "faa3c4ea-e6ae-5853-87c6-8147df77bbb3"))
+(symbol (lib_id "power:GND") (at 193.04 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f185f702-4d76-5ab6-b73a-bc978f8f2043") (property "Reference" "#PWR10" (at 193.04 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 191.14 80 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "cc1bcf82-6449-5d0d-8fbc-607583315e89")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR10") (unit 1)))))
+(symbol (lib_id "Device:Thermistor_NTC") (at 213.36 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ce67a1cb-588f-5f4c-82e5-76cb0a4502af") (property "Reference" "TH1" (at 215.76 70.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10k B3950" (at 215.76 72.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:MF52A_HandLap_P2.00mm" (at 213.36 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/MF52A103F3950.pdf" (at 213.36 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 213.36 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "MF52A103F3950" (at 213.36 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "SURGING" (at 213.36 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C5439706" (at 213.36 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "ffa67277-7b70-51e2-a311-8806fa5a5405")) (pin "2" (uuid "f65aaa69-0e54-5abb-92cb-cb9a13059a07")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "TH1") (unit 1)))))
+(wire (pts (xy 213.36 67.31) (xy 213.36 64.77)) (stroke (width 0) (type default)) (uuid "c5c1f3ef-e448-527c-9249-f00120f2c70a"))
+(label "CHG_TS" (at 213.36 64.77 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7d4bb6d2-fbe7-5997-909f-644759acba3f"))
+(wire (pts (xy 213.36 74.93) (xy 213.36 77.47)) (stroke (width 0) (type default)) (uuid "99baa582-412d-5a08-a67d-26ac1d8d0434"))
+(symbol (lib_id "power:GND") (at 213.36 77.47 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e3acb510-b986-5bd1-a1d8-bc464af5dcf6") (property "Reference" "#PWR11" (at 213.36 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 211.46 81.27 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "57c6b8dc-f9e9-5fb4-923f-476912e2bb69")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR11") (unit 1)))))
+(symbol (lib_id "Device:R_Small") (at 152.4 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e4ff5e67-a148-5eb3-b0f3-650bf614abfb") (property "Reference" "R4" (at 154.8 105.58 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10k 1%" (at 154.8 107.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 152.4 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 152.4 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 152.4 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF1002TCE" (at 152.4 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 152.4 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C25744" (at 152.4 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "c1b80fd1-9520-546c-8a72-85c21d9ae1eb")) (pin "2" (uuid "1964175d-c4eb-5d59-ad52-2ade3a0fc2ba")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R4") (unit 1)))))
+(wire (pts (xy 152.4 104.14) (xy 152.4 101.6)) (stroke (width 0) (type default)) (uuid "48bc7cd2-32ae-542f-be61-3aa2cc818be9"))
+(label "CHG_SCL" (at 152.4 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cbf07c36-eea4-500d-a45f-1d0dbf0ac691"))
+(wire (pts (xy 152.4 109.22) (xy 152.4 111.76)) (stroke (width 0) (type default)) (uuid "bba78a46-c918-5cf1-8e38-3cd02337ce5d"))
+(label "AA_3V0" (at 152.4 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6053828e-808e-580c-be20-28caa2754042"))
+(symbol (lib_id "Device:R_Small") (at 172.72 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "16a6f9fc-2b25-5d20-bf8d-c45429a6e896") (property "Reference" "R5" (at 175.12 105.58 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10k 1%" (at 175.12 107.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 172.72 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 172.72 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 172.72 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF1002TCE" (at 172.72 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 172.72 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C25744" (at 172.72 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "417ae1b7-4a3f-5d15-b9b5-7b5f5a15a9c4")) (pin "2" (uuid "aaf8d508-415b-5926-9312-19c482578ef4")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R5") (unit 1)))))
+(wire (pts (xy 172.72 104.14) (xy 172.72 101.6)) (stroke (width 0) (type default)) (uuid "b25d7208-06c7-5287-9a85-f702487eeb48"))
+(label "CHG_SDA" (at 172.72 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "820123d4-b024-5fcb-a964-72766d62c0a5"))
+(wire (pts (xy 172.72 109.22) (xy 172.72 111.76)) (stroke (width 0) (type default)) (uuid "dfdbca05-7957-537b-87bb-0d3511204746"))
+(label "AA_3V0" (at 172.72 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "74020f98-e1ac-5dcd-b21c-5af5629df99a"))
+(symbol (lib_id "Connector:TestPoint") (at 203.2 106.68 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e3676096-0ea1-5172-ba84-3adc3d96b70f") (property "Reference" "TP1" (at 205.4 103.08 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "STAT" (at 205.4 105.08 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm" (at 203.2 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 203.2 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 203.2 106.68 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "f016b086-599a-5b96-9500-937e2d011e95")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "TP1") (unit 1)))))
+(wire (pts (xy 203.2 106.68) (xy 203.2 109.22)) (stroke (width 0) (type default)) (uuid "cbfb3a21-b119-56ff-b399-911071cecd74"))
+(label "CHG_STAT" (at 203.2 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ea5fe321-6e4c-5c36-99ff-bdcafcfe3f81"))
+(symbol (lib_id "Connector:TestPoint") (at 251.46 35.56 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "a81cd482-ff3f-582a-883d-d97b3e72a75b") (property "Reference" "J1" (at 253.66 31.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "CELL1+" (at 253.66 33.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_3.0x3.0mm" (at 251.46 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 251.46 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 251.46 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "5f27011f-ddd9-545c-96e0-8bf465493040")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J1") (unit 1)))))
+(wire (pts (xy 251.46 35.56) (xy 251.46 38.1)) (stroke (width 0) (type default)) (uuid "4c4ad20b-d708-5a07-ba3e-d48fb3d26e40"))
+(label "CELL1_P" (at 251.46 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f7b9f3f4-ce3d-59dd-b97d-0ec2edce8c8b"))
+(symbol (lib_id "Connector:TestPoint") (at 274.32 35.56 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "1ca2fc86-8419-58d3-ac55-90ce2aa0d717") (property "Reference" "J2" (at 276.52 31.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "CELL1-" (at 276.52 33.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_3.0x3.0mm" (at 274.32 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 274.32 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 274.32 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "3b02be9c-3021-5f61-9be7-e4f0ca4221b3")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J2") (unit 1)))))
+(wire (pts (xy 274.32 35.56) (xy 274.32 38.1)) (stroke (width 0) (type default)) (uuid "b43fe983-18e8-5d64-9fe3-6b6429a11d98"))
+(label "CELL_N" (at 274.32 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1ed7b148-5584-5b3a-a4e2-64b852469410"))
+(symbol (lib_id "Connector:TestPoint") (at 297.18 35.56 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "825f0a11-752b-5a09-8f0f-6ff8562b03db") (property "Reference" "J3" (at 299.38 31.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "CELL2+" (at 299.38 33.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_3.0x3.0mm" (at 297.18 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 297.18 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 297.18 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "6922e211-de52-5f8b-b575-f5e31b36d3d2")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J3") (unit 1)))))
+(wire (pts (xy 297.18 35.56) (xy 297.18 38.1)) (stroke (width 0) (type default)) (uuid "ffa1c186-b024-57b2-b617-76a2bbae4481"))
+(label "CELL2_P" (at 297.18 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "caa505b4-8466-54fe-82c6-40ffbc343049"))
+(symbol (lib_id "Connector:TestPoint") (at 320.04 35.56 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e6d09af2-bc1a-566a-8955-b7e621b1cc7e") (property "Reference" "J4" (at 322.24 31.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "CELL2-" (at 322.24 33.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_3.0x3.0mm" (at 320.04 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 320.04 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 320.04 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "d54b7d31-c3f9-5fcd-ba17-c2a8eb34fef8")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J4") (unit 1)))))
+(wire (pts (xy 320.04 35.56) (xy 320.04 38.1)) (stroke (width 0) (type default)) (uuid "d398e665-2945-5c05-bffa-3c5977d57004"))
+(label "CELL_N" (at 320.04 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a469bb21-c5b0-58de-ae58-caedfd7a9c7a"))
+(symbol (lib_id "Device:Fuse_Small") (at 347.98 35.56 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3b0b79f6-cfa0-5da5-a3c0-f23ab994d76f") (property "Reference" "F1" (at 350.38 34.46 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1A" (at 350.38 36.66 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Fuse:Fuse_0402_1005Metric" (at 347.98 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/JFC0402.pdf" (at 347.98 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 347.98 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "JFC0402-1100FS" (at 347.98 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "JFC" (at 347.98 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C136321" (at 347.98 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "31d0208e-e948-5886-86b4-1e9f309172c3")) (pin "2" (uuid "027ea41d-9c31-5569-bd69-f2646cd78271")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "F1") (unit 1)))))
+(wire (pts (xy 347.98 33.02) (xy 347.98 30.48)) (stroke (width 0) (type default)) (uuid "387da20d-833b-533d-b305-c109b982028e"))
+(label "CELL1_P" (at 347.98 30.48 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d5f4476b-599a-56a4-977d-64eed84b0d63"))
+(wire (pts (xy 347.98 38.1) (xy 347.98 40.64)) (stroke (width 0) (type default)) (uuid "b907c326-a59e-546e-b3ff-27e483613dae"))
+(label "VBAT" (at 347.98 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "043a7077-4d85-5579-9338-f6c121301dfb"))
+(symbol (lib_id "Device:Fuse_Small") (at 373.38 35.56 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4e7a3389-ea32-5e73-9bf7-b8ed7c6997b5") (property "Reference" "F2" (at 375.78 34.46 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1A" (at 375.78 36.66 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Fuse:Fuse_0402_1005Metric" (at 373.38 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/JFC0402.pdf" (at 373.38 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 373.38 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "JFC0402-1100FS" (at 373.38 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "JFC" (at 373.38 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C136321" (at 373.38 35.56 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "b1c435d0-b976-5ab5-8bc9-87d66dda045e")) (pin "2" (uuid "09be6beb-6244-5f22-90b4-a996e096ac39")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "F2") (unit 1)))))
+(wire (pts (xy 373.38 33.02) (xy 373.38 30.48)) (stroke (width 0) (type default)) (uuid "9e663081-139e-5758-8fbd-ba798e1eb3cf"))
+(label "CELL2_P" (at 373.38 30.48 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8b52b7e8-a87b-5ce1-8029-1d91a9d1b84d"))
+(wire (pts (xy 373.38 38.1) (xy 373.38 40.64)) (stroke (width 0) (type default)) (uuid "25a1ce83-01d1-57fe-9356-81d7433d25b6"))
+(label "VBAT" (at 373.38 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4c01501a-b082-5ee9-b885-f7a515237996"))
+(symbol (lib_id "Device:R_Small") (at 251.46 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "97e145ac-a761-5665-af29-d54a6e3b14a8") (property "Reference" "R6" (at 253.86 75.1 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2k 1%" (at 253.86 77.3 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 251.46 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/UNI-ROYAL-0402.pdf" (at 251.46 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 251.46 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF2001TCE" (at 251.46 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 251.46 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C4109" (at 251.46 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "6a1a5b72-77d8-5d8b-9fc7-f3a5c0b12d81")) (pin "2" (uuid "560b86a6-6352-565a-ae5b-85526ad85ed7")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R6") (unit 1)))))
+(wire (pts (xy 251.46 73.66) (xy 251.46 71.12)) (stroke (width 0) (type default)) (uuid "224ae299-a2e2-5d3a-8baf-9b084fb8004c"))
+(label "VBAT" (at 251.46 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "59f7f7eb-0a85-5f44-8f71-fcb56b478514"))
+(wire (pts (xy 251.46 78.74) (xy 251.46 81.28)) (stroke (width 0) (type default)) (uuid "29eeee7a-77e7-5aa3-b911-f52e7523745b"))
+(label "PROT_BAT" (at 251.46 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f97c64f3-f1da-5c66-983b-cbe42df5be0d"))
+(symbol (lib_id "Device:C_Small") (at 271.78 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e5f885ee-c796-51a9-b3ec-1634f52c5912") (property "Reference" "C7" (at 274.18 75.1 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF 25V X5R" (at 274.18 77.3 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 271.78 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL21A226MAQNNNE.pdf" (at 271.78 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 271.78 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL21A226MAQNNNE" (at 271.78 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 271.78 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C45783" (at 271.78 76.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "1c8069cc-e5c0-59be-b87e-0f683daa1726")) (pin "2" (uuid "44106d30-d78e-5811-a504-c4b0bb5253e0")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C7") (unit 1)))))
+(wire (pts (xy 271.78 73.66) (xy 271.78 71.12)) (stroke (width 0) (type default)) (uuid "b183089c-523d-5959-9dfb-1dd4b4b7b98f"))
+(label "PROT_BAT" (at 271.78 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "14e37809-22cc-545e-b3dd-f4433c66c38c"))
+(wire (pts (xy 271.78 78.74) (xy 271.78 81.28)) (stroke (width 0) (type default)) (uuid "aa2b7bcb-339b-5a8d-a228-61bc86ba6097"))
+(label "CELL_N" (at 271.78 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "90af982d-2a71-5edb-8db6-00fa9890a145"))
+(symbol (lib_id "xbox-pack:BQ29700DSE") (at 309.88 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "37b78140-e338-577d-8840-1ff1d6c6b9f0") (property "Reference" "U2" (at 297.18 66.98 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "BQ29700DSER" (at 313.08 80.54 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_SON:WSON-6_1.5x1.5mm_P0.5mm" (at 309.88 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/BQ29700.pdf" (at 309.88 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 309.88 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "BQ29700DSER" (at 309.88 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Texas Instruments" (at 309.88 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C183096" (at 309.88 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "5" (uuid "e3aabbd2-dfe9-5c9a-a01e-eb193751fdf1")) (pin "6" (uuid "69cd6ed9-695e-56f4-abf3-329fd7240851")) (pin "3" (uuid "0294c52d-69bb-527f-9dd6-c040b6d4f68b")) (pin "2" (uuid "fd98b7a2-2892-5462-bead-8de32707801f")) (pin "1" (uuid "0259e684-21a6-5570-a3ff-a2cea2db2501")) (pin "4" (uuid "4914794c-e3b0-5987-970f-fa2864f3c3f2")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "U2") (unit 1)))))
+(no_connect (at 325.12 76.2) (uuid "05cadb7b-7412-53bc-b1b9-58550e9c1422"))
+(wire (pts (xy 294.64 71.12) (xy 292.1 71.12)) (stroke (width 0) (type default)) (uuid "9e383d36-81a7-54db-b9cd-0b01315c6af5"))
+(label "PROT_BAT" (at 292.1 71.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a0337d3d-1e37-5ed4-9e49-1315b74dab46"))
+(wire (pts (xy 294.64 73.66) (xy 292.1 73.66)) (stroke (width 0) (type default)) (uuid "bb08bbff-653d-572f-babb-ae5b649193b1"))
+(label "PROT_VM" (at 292.1 73.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "74b573fd-d935-5fce-bf0c-6bc0cef9ac84"))
+(wire (pts (xy 325.12 71.12) (xy 327.66 71.12)) (stroke (width 0) (type default)) (uuid "8d260958-1de7-59f4-ac04-489e923ac6e4"))
+(label "GATE_DSG" (at 327.66 71.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ebfffa94-0d07-59d8-89a8-713ed53ed94a"))
+(wire (pts (xy 325.12 73.66) (xy 327.66 73.66)) (stroke (width 0) (type default)) (uuid "abae0c88-c935-5988-8209-417cf0e62b0c"))
+(label "PROT_COUT" (at 327.66 73.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8dbdfb42-2d2d-53c4-a26d-39b78869bea5"))
+(wire (pts (xy 309.88 81.28) (xy 309.88 83.82)) (stroke (width 0) (type default)) (uuid "1d2865be-5d31-5619-9556-5cc4c40a978e"))
+(label "CELL_N" (at 309.88 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "29e3e331-4fa9-582e-8659-8c192b94318c"))
+(symbol (lib_id "Device:R_Small") (at 251.46 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8de21303-d1d1-5494-bf46-aaef51dc80f9") (property "Reference" "R7" (at 253.86 110.66 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.7k 1%" (at 253.86 112.86 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_UNI_ROYAL_0603" (at 251.46 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 251.46 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 251.46 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0603WAF2701T5E" (at 251.46 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 251.46 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C13167" (at 251.46 111.76 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "18179049-3a29-566a-9a80-cd91bb72abce")) (pin "2" (uuid "0576314d-92e6-50f8-a165-772eea23c8f1")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R7") (unit 1)))))
+(wire (pts (xy 251.46 109.22) (xy 251.46 106.68)) (stroke (width 0) (type default)) (uuid "326eb763-48a6-5c0c-b49f-fc04a6f245ff"))
+(label "PROT_VM" (at 251.46 106.68 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "33467141-86ad-5b88-b075-6742886bc80d"))
+(wire (pts (xy 251.46 114.3) (xy 251.46 116.84)) (stroke (width 0) (type default)) (uuid "8419aba4-749a-5a96-8653-fd8edfa09229"))
+(symbol (lib_id "power:GND") (at 251.46 116.84 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "10cbf110-6a41-54e0-bb98-c7b4e76a5f69") (property "Reference" "#PWR12" (at 251.46 116.84 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 249.56 120.64 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "83218f9e-26ae-59d8-aa17-5c9f1d88e584")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR12") (unit 1)))))
+(symbol (lib_id "Device:R_Small") (at 358.14 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4c24ccf8-b098-5d90-83f1-a3d9acf52ef4") (property "Reference" "R13" (at 360.54 70.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "12k 1%" (at 360.54 72.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 358.14 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/UNI-ROYAL-0402.pdf" (at 358.14 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 358.14 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF1202TCE" (at 358.14 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 358.14 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C25752" (at 358.14 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "86552595-c34c-559b-8735-be85c838ea08")) (pin "2" (uuid "5caed9eb-9ce2-5299-9332-5f32c2f9e2cb")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R13") (unit 1)))))
+(wire (pts (xy 358.14 68.58) (xy 358.14 66.04)) (stroke (width 0) (type default)) (uuid "dae30214-3580-5271-a870-5d03dcac91d2"))
+(label "PROT_VM" (at 358.14 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a753d507-d4ff-5ac5-b8de-1785292b384d"))
+(wire (pts (xy 358.14 73.66) (xy 358.14 76.2)) (stroke (width 0) (type default)) (uuid "8359b4e6-107f-52fd-a041-ad54c56b7627"))
+(label "VM_FILTER" (at 358.14 76.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d473594c-7ba7-520f-8852-e06f149097dd"))
+(symbol (lib_id "Device:C_Small") (at 381 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "263dd4d3-6460-531b-aba2-bd4ac6ecd19f") (property "Reference" "C11" (at 383.4 70.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1uF 25V X5R" (at 383.4 72.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 381 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL05A105KA5NQNC.pdf" (at 381 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 381 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL05A105KA5NQNC" (at 381 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 381 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C52923" (at 381 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "f83298a6-e760-5b23-a1a5-dbd1b4c3bb19")) (pin "2" (uuid "8ec019b2-f514-546e-82af-c3b4d04cbce6")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C11") (unit 1)))))
+(wire (pts (xy 381 68.58) (xy 381 66.04)) (stroke (width 0) (type default)) (uuid "dd2f0870-c447-59d5-bf45-d33f4a320ef7"))
+(label "VM_FILTER" (at 381 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "35025109-8d2c-5349-a2de-fe4b7687df50"))
+(wire (pts (xy 381 73.66) (xy 381 76.2)) (stroke (width 0) (type default)) (uuid "ebcdda26-a9e9-5e07-8cd6-f1008b989092"))
+(label "CELL_N" (at 381 76.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "624adb79-9c7e-5b91-b9d0-720da304c379"))
+(symbol (lib_id "Device:R_Small") (at 381 114.3 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4a924988-f82e-5a4d-9eff-545ce3c36de4") (property "Reference" "R12" (at 383.4 113.2 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1.27M 1%" (at 383.4 115.4 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 381 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/UNI-ROYAL-0402.pdf" (at 381 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 381 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF1274TCE" (at 381 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 381 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C423247" (at 381 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "7b2bdc72-8165-5f0a-88ef-c49cce148478")) (pin "2" (uuid "b00f7fb9-9951-58c2-99ed-3e4c312a3847")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R12") (unit 1)))))
+(wire (pts (xy 381 111.76) (xy 381 109.22)) (stroke (width 0) (type default)) (uuid "b131d4b1-4f68-5a8c-b9f9-c7cc8f08b981"))
+(label "PROT_COUT" (at 381 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9acff8dd-cd3d-594c-ac9e-c7b506ee4588"))
+(wire (pts (xy 381 116.84) (xy 381 119.38)) (stroke (width 0) (type default)) (uuid "9b86a0a4-03ee-5960-a5a8-e1a5730b857d"))
+(label "GATE_CHG" (at 381 119.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6376027d-88cb-5e4a-b1d1-2db039bda209"))
+(symbol (lib_id "xbox-pack:CSD87313DMS") (at 309.88 114.3 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a24f43bd-c24b-5c46-8fdb-e7f0bff8f57f") (property "Reference" "Q1" (at 297.18 107.62 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "CSD87313DMS" (at 313.08 121.18 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Pack_Custom:Texas_DMS_VSON-8_3.3x3.3mm_P0.65mm" (at 309.88 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CSD87313DMS.pdf" (at 309.88 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 309.88 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CSD87313DMS" (at 309.88 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Texas Instruments" (at 309.88 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C2863848" (at 309.88 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "b5c51a82-7bdd-5774-b610-b5fa497de05f")) (pin "7" (uuid "540c5b38-a89f-5d97-8826-da42975b7e7f")) (pin "8" (uuid "48b4dcc5-c10a-5057-9920-68aa8013e79b")) (pin "4" (uuid "398fa922-af29-5f8d-abea-a3f4dd955839")) (pin "5" (uuid "410f57cf-0174-52ab-920f-80c8ffb551bc")) (pin "6" (uuid "ceaedc49-9c5c-5995-a059-7c451af66b6a")) (pin "2" (uuid "68a8e555-4ff7-5ff7-b0c9-2dc1bd5d97ec")) (pin "3" (uuid "d9fa073f-9e77-5ea4-bf6a-b2f1a7f7c36e")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "Q1") (unit 1)))))
+(wire (pts (xy 294.64 111.76) (xy 292.1 111.76)) (stroke (width 0) (type default)) (uuid "49ca1bc2-b366-5fbe-ac34-c704fe95445a"))
+(label "GATE_DSG" (at 292.1 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "890e8a76-eed4-5f71-b126-60a2578f585e"))
+(wire (pts (xy 294.64 114.3) (xy 292.1 114.3)) (stroke (width 0) (type default)) (uuid "a24b31d0-329f-5c0e-9b69-723fc6847826"))
+(wire (pts (xy 294.64 116.84) (xy 292.1 116.84)) (stroke (width 0) (type default)) (uuid "04039853-016e-5b2f-9ad8-9e97dde53232"))
+(wire (pts (xy 292.1 114.3) (xy 292.1 116.84)) (stroke (width 0) (type default)) (uuid "03956884-5a62-5e53-a711-30dc4e985d31"))
+(label "CELL_N" (at 292.1 114.3 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0ac51520-1e0e-5b93-8ff3-0e9c41979b84"))
+(wire (pts (xy 325.12 111.76) (xy 327.66 111.76)) (stroke (width 0) (type default)) (uuid "ff923df0-73bf-5144-a0a2-04a97e56384e"))
+(label "GATE_CHG" (at 327.66 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "df076c90-9cce-5e8c-a4f9-a75d8bf06ac3"))
+(wire (pts (xy 325.12 114.3) (xy 327.66 114.3)) (stroke (width 0) (type default)) (uuid "93a62020-9809-5c61-81ea-3803c5a625df"))
+(wire (pts (xy 325.12 116.84) (xy 327.66 116.84)) (stroke (width 0) (type default)) (uuid "677e34cb-6a73-5e76-a6a4-5d8fd871cb86"))
+(wire (pts (xy 327.66 114.3) (xy 327.66 116.84)) (stroke (width 0) (type default)) (uuid "984bf8bd-1592-5fd9-b17f-5b1f7b6bc04b"))
+(label "FET_S2" (at 327.66 114.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e5bd752e-c00b-5da7-ac40-0cfb1bffba56"))
+(wire (pts (xy 307.34 106.68) (xy 307.34 104.14)) (stroke (width 0) (type default)) (uuid "091f5774-475b-5ee4-8126-c8b79506144b"))
+(wire (pts (xy 309.88 106.68) (xy 309.88 104.14)) (stroke (width 0) (type default)) (uuid "4eb325d5-9502-5c00-a71d-0df4f60c0b9f"))
+(wire (pts (xy 307.34 104.14) (xy 309.88 104.14)) (stroke (width 0) (type default)) (uuid "e7debe4e-5179-5d71-a22b-75aa7f3ff773"))
+(label "FET_MID" (at 307.34 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f22cf4ea-5585-5052-8b87-5da1ae33b9e1"))
+(symbol (lib_id "Device:R_Small") (at 358.14 114.3 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "981a6819-8d17-596f-bd94-dde0a37c6a1b") (property "Reference" "R11" (at 360.54 113.2 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "50mR 1% 1W" (at 360.54 115.4 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_Vishay_WSL2512_7mR-500mR" (at 358.14 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/WSL.pdf" (at 358.14 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 358.14 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "WSL2512R0500FEA" (at 358.14 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Vishay" (at 358.14 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C413486" (at 358.14 114.3 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "31fcf188-fd13-5c6c-b957-22de407c14c5")) (pin "2" (uuid "b62d849f-9c45-504d-add7-246b49e0202b")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R11") (unit 1)))))
+(wire (pts (xy 358.14 111.76) (xy 358.14 109.22)) (stroke (width 0) (type default)) (uuid "088d8a72-3ad1-58c4-8101-74d98074d76a"))
+(label "FET_S2" (at 358.14 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7a5b31b9-2c42-50cd-96de-4c3936f41034"))
+(wire (pts (xy 358.14 116.84) (xy 358.14 119.38)) (stroke (width 0) (type default)) (uuid "bebc9f94-8b62-5cda-a1d0-df49febdf8f6"))
+(symbol (lib_id "power:GND") (at 358.14 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3bcc94b2-724f-5c96-849a-6e312905e5ab") (property "Reference" "#PWR13" (at 358.14 119.38 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 356.24 123.18 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "3ef7594f-f76a-54d0-88e1-9a76ea993503")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR13") (unit 1)))))
+(symbol (lib_id "Device:D_Schottky") (at 27.94 266.7 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ca799d62-e281-5d43-b6f8-0978f70d425f") (property "Reference" "D3" (at 30.34 265.6 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "B5817WS" (at 30.34 267.8 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Pack_Custom:D_MDD_SOD323" (at 27.94 266.7 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/B5817WS.pdf" (at 27.94 266.7 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 27.94 266.7 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "B5817WS" (at 27.94 266.7 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "MDD" (at 27.94 266.7 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C114023" (at 27.94 266.7 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "e80325e8-d452-56b5-9cfe-0f42502d79c2")) (pin "2" (uuid "0ae5194a-4bda-5289-bbfd-8c2f0b9369a8")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "D3") (unit 1)))))
+(wire (pts (xy 27.94 262.89) (xy 27.94 260.35)) (stroke (width 0) (type default)) (uuid "3e0fba88-5c38-57a8-aa0a-ba96a2c34064"))
+(label "PROT_BAT" (at 27.94 260.35 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "82b491a2-8995-5f69-99f7-4100904c219c"))
+(wire (pts (xy 27.94 270.51) (xy 27.94 273.05)) (stroke (width 0) (type default)) (uuid "2e85ca5e-6017-579d-8724-057b9319b034"))
+(label "VBAT" (at 27.94 273.05 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3903301f-c0b1-5570-b299-49ef47bebaf8"))
+(symbol (lib_id "Device:C_Small") (at 55.88 266.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "301e2c52-1cf7-5f0d-a0e2-cc25793a915c") (property "Reference" "C13" (at 58.28 265.6 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF 25V X5R" (at 58.28 267.8 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 55.88 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL21A226MAQNNNE.pdf" (at 55.88 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 55.88 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL21A226MAQNNNE" (at 55.88 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 55.88 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C45783" (at 55.88 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "94ed7552-70a5-5481-90b5-7901682b3447")) (pin "2" (uuid "8e1c80f7-e746-511d-ab63-5562bbe53d81")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C13") (unit 1)))))
+(wire (pts (xy 55.88 264.16) (xy 55.88 261.62)) (stroke (width 0) (type default)) (uuid "03b5b572-f52a-5f1a-8b2c-0816e3c35f83"))
+(label "PROT_BAT" (at 55.88 261.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2dfa575c-6ded-5655-a859-73c754033d67"))
+(wire (pts (xy 55.88 269.24) (xy 55.88 271.78)) (stroke (width 0) (type default)) (uuid "76dd73bc-a6d4-5562-8b44-2488d2a61f0e"))
+(label "CELL_N" (at 55.88 271.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f6f8b542-910d-5e6e-a955-eb408c1944a8"))
+(symbol (lib_id "Device:C_Small") (at 83.82 266.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "22b0e9fe-28bf-5c0c-abdc-68fde77acb3a") (property "Reference" "C14" (at 86.22 265.6 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1uF 25V X5R" (at 86.22 267.8 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 83.82 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL05A105KA5NQNC.pdf" (at 83.82 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 83.82 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL05A105KA5NQNC" (at 83.82 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 83.82 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C52923" (at 83.82 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "a1846285-5d8e-5570-a44c-01e590c3626c")) (pin "2" (uuid "0adb2b22-4ec5-5460-8517-595de71edab2")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C14") (unit 1)))))
+(wire (pts (xy 83.82 264.16) (xy 83.82 261.62)) (stroke (width 0) (type default)) (uuid "53dc78a9-87a5-5335-a029-24131f676a33"))
+(label "VM_FILTER" (at 83.82 261.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "19d1c6d3-2f70-5295-91c5-2d3c8098d03c"))
+(wire (pts (xy 83.82 269.24) (xy 83.82 271.78)) (stroke (width 0) (type default)) (uuid "7591eb57-98a6-57cf-9659-af90ae8113a0"))
+(label "CELL_N" (at 83.82 271.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "71a13acc-cf99-5974-bcb7-743f0812eab2"))
+(symbol (lib_id "Device:C_Small") (at 109.22 266.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6bf53cf1-df5e-5bd2-b933-2c26daddb705") (property "Reference" "C12" (at 111.62 265.6 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1uF 25V X5R" (at 111.62 267.8 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 109.22 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL05A105KA5NQNC.pdf" (at 109.22 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 109.22 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL05A105KA5NQNC" (at 109.22 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 109.22 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C52923" (at 109.22 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "b4a6f890-e40d-5d36-a558-613e9f9dc4c6")) (pin "2" (uuid "6b588a8c-87a6-538f-8682-58b94e8c75f5")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C12") (unit 1)))))
+(wire (pts (xy 109.22 264.16) (xy 109.22 261.62)) (stroke (width 0) (type default)) (uuid "ba26b402-db7b-5b02-b6b3-605cc2c74af8"))
+(label "VM_FILTER" (at 109.22 261.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c6fbffac-43dd-5b27-9499-2b497031b882"))
+(wire (pts (xy 109.22 269.24) (xy 109.22 271.78)) (stroke (width 0) (type default)) (uuid "9909a802-a073-53b8-8845-2581cd94dc4f"))
+(label "CELL_N" (at 109.22 271.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6be5f778-7689-5ab2-b128-cb10fdb1fba4"))
+(symbol (lib_id "Device:R_Small") (at 137.16 266.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0b6959bb-2c02-5dc1-83a2-420eb59e7cde") (property "Reference" "R14" (at 139.56 265.6 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "820k 1%" (at 139.56 267.8 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 137.16 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/UNI-ROYAL-0402.pdf" (at 137.16 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 137.16 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF8203TCE" (at 137.16 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 137.16 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C67558" (at 137.16 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "cb93a26e-b2fe-50ce-bc81-a2b9eb89e076")) (pin "2" (uuid "15a4032a-d555-5349-9680-d93168aa8ae4")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R14") (unit 1)))))
+(wire (pts (xy 137.16 264.16) (xy 137.16 261.62)) (stroke (width 0) (type default)) (uuid "87ffe225-67db-5102-a61f-e4dcf23e9e71"))
+(label "PROT_COUT" (at 137.16 261.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "315fcadc-ff0a-50b4-83f7-0a89ae0f8c26"))
+(wire (pts (xy 137.16 269.24) (xy 137.16 271.78)) (stroke (width 0) (type default)) (uuid "3e006ffa-fd79-5e07-890f-f017b9e276d6"))
+(label "VM_FILTER" (at 137.16 271.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "aa6facbe-d374-5cd2-8f69-6798d23a071e"))
+(symbol (lib_id "Device:R_Small") (at 162.56 266.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6c0f76de-6605-592a-b1aa-2a9586aa4945") (property "Reference" "R15" (at 164.96 265.6 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "402k 1%" (at 164.96 267.8 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 162.56 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/UNI-ROYAL-0402.pdf" (at 162.56 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 162.56 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF4023TCE" (at 162.56 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 162.56 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C25785" (at 162.56 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "6e5532c1-05fd-5457-b876-6cf1a75f7c42")) (pin "2" (uuid "800e84e8-c70c-550e-a1a9-59b1f97c3066")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R15") (unit 1)))))
+(wire (pts (xy 162.56 264.16) (xy 162.56 261.62)) (stroke (width 0) (type default)) (uuid "d81015bf-efde-555e-ac76-241d73150e89"))
+(label "GATE_DSG" (at 162.56 261.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ed743c9c-184f-532c-aac4-53b7433daf25"))
+(wire (pts (xy 162.56 269.24) (xy 162.56 271.78)) (stroke (width 0) (type default)) (uuid "0cd85292-7a9f-5d00-b81c-f5f6691250ab"))
+(label "CELL_N" (at 162.56 271.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8e808657-ecd6-59a0-a82f-293331e0da13"))
+(symbol (lib_id "Device:R_Small") (at 195.58 266.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ab7e0d74-64a8-5d91-b3e2-3f3e68e97688") (property "Reference" "R16" (at 197.98 265.6 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10M 1%" (at 197.98 267.8 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 195.58 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/UNI-ROYAL-0402.pdf" (at 195.58 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 195.58 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "0402WGF1005TCE" (at 195.58 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "UNI-ROYAL" (at 195.58 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C26082" (at 195.58 266.7 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "e6233272-92d5-59f7-9df6-860407021f10")) (pin "2" (uuid "c406763f-0e15-50de-b45b-8c37d826e524")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R16") (unit 1)))))
+(wire (pts (xy 195.58 264.16) (xy 195.58 261.62)) (stroke (width 0) (type default)) (uuid "42c37d78-d9e6-5f9d-8bbd-92d83648942a"))
+(label "GATE_DSG" (at 195.58 261.62 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4f18a124-d9ef-5f12-8e06-6ee52047abb7"))
+(wire (pts (xy 195.58 269.24) (xy 195.58 271.78)) (stroke (width 0) (type default)) (uuid "14e3d435-1918-5877-b5b7-efe6003b9a3b"))
+(label "PROT_BAT" (at 195.58 271.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "31158a64-b343-56d2-aa9c-f69410509612"))
+(symbol (lib_id "Device:C_Small") (at 25.4 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9de4d2d1-5d8b-5a08-acf4-928931e652d9") (property "Reference" "C8" (at 27.8 181.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF 25V X5R" (at 27.8 183.98 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 25.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL21A226MAQNNNE.pdf" (at 25.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 25.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL21A226MAQNNNE" (at 25.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 25.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C45783" (at 25.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "c54ffead-6ce7-5c98-ab9b-b063b0a99739")) (pin "2" (uuid "0ad0d755-af1f-52a6-a400-332fb7be6a89")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C8") (unit 1)))))
+(wire (pts (xy 25.4 180.34) (xy 25.4 177.8)) (stroke (width 0) (type default)) (uuid "cea2ea35-ef49-594d-aff0-ffc73c938613"))
+(label "VSYS" (at 25.4 177.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "21a675aa-fca3-574a-8cb6-8b3d0c279e5d"))
+(wire (pts (xy 25.4 185.42) (xy 25.4 187.96)) (stroke (width 0) (type default)) (uuid "bd6d3dfc-356f-5d73-ba75-10b94db5af1c"))
+(symbol (lib_id "power:GND") (at 25.4 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "66bb420d-7ddd-52b7-8659-32efa760cacd") (property "Reference" "#PWR14" (at 25.4 187.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 23.5 191.76 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "de7de00b-4b4a-5888-9da9-68f4eb2f5eb6")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR14") (unit 1)))))
+(symbol (lib_id "xbox-pack:TLV62569PDRL") (at 86.36 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "aed23bb4-8322-5e66-a4e3-e91e6a15eeee") (property "Reference" "U3" (at 73.66 176.2 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "TLV62569PDRLR" (at 89.56 189.76 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Pack_Custom:Texas_DRL0006A_SOT-563_1.6x1.6mm_P0.5mm" (at 86.36 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/TLV62569.pdf" (at 86.36 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 86.36 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "TLV62569PDRLR" (at 86.36 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Texas Instruments" (at 86.36 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C398364" (at 86.36 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "3" (uuid "e0b34e19-2895-53c2-b5fc-c5a6e3546851")) (pin "5" (uuid "0e4174df-39a4-5930-966d-ae5fcc905fdb")) (pin "4" (uuid "0614a5cc-9a9c-59e4-acc1-8fabe0c77ff9")) (pin "1" (uuid "87a8f61c-7981-5d4b-859f-a88fb47733b9")) (pin "6" (uuid "59040476-b334-58a6-9811-6071b02013df")) (pin "2" (uuid "1f51bab1-2f6c-53c0-9100-05cf91523030")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "U3") (unit 1)))))
+(no_connect (at 101.6 185.42) (uuid "d3bf4316-d529-54ea-a5af-57bf0e156def"))
+(wire (pts (xy 71.12 180.34) (xy 68.58 180.34)) (stroke (width 0) (type default)) (uuid "a7eaff52-8f02-5883-be09-62be7c363111"))
+(wire (pts (xy 71.12 182.88) (xy 68.58 182.88)) (stroke (width 0) (type default)) (uuid "174dabe0-0782-5732-a5cf-1a571286c1fb"))
+(wire (pts (xy 68.58 180.34) (xy 68.58 182.88)) (stroke (width 0) (type default)) (uuid "fc47402b-70b1-5659-bb64-39c129ededfa"))
+(label "VSYS" (at 68.58 180.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "02f60001-898c-5b8a-a071-c07b466ed877"))
+(wire (pts (xy 101.6 180.34) (xy 104.14 180.34)) (stroke (width 0) (type default)) (uuid "6686591f-bd4c-5b3d-950f-373edcab7a0d"))
+(label "BUCK_SW" (at 104.14 180.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8e5485b8-ff61-5398-98e0-5abf92d7f6fd"))
+(wire (pts (xy 101.6 182.88) (xy 104.14 182.88)) (stroke (width 0) (type default)) (uuid "2cc71899-b387-5d2c-a8ad-1045d80ccd20"))
+(label "BUCK_FB" (at 104.14 182.88 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "921c103b-14f1-59b3-bfeb-618253c6a58c"))
+(wire (pts (xy 86.36 190.5) (xy 86.36 193.04)) (stroke (width 0) (type default)) (uuid "9e10d09e-cd99-5e78-9fa9-6713dbae30d5"))
+(symbol (lib_id "power:GND") (at 86.36 193.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1ac8deae-437a-59c8-ba31-6808c62faa58") (property "Reference" "#PWR15" (at 86.36 193.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 84.46 196.84 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "45a61150-afcf-51bd-bd18-4cd7b578b72b")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR15") (unit 1)))))
+(symbol (lib_id "Device:L_Small") (at 132.08 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1747f4e1-326f-5eaa-94fd-30656e8760b9") (property "Reference" "L2" (at 134.48 181.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1uH" (at 134.48 183.98 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Pack_Custom:L_STC201610" (at 132.08 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/STC201610.pdf" (at 132.08 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 132.08 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "STC201610-1R0MT" (at 132.08 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "LanTu Micro" (at 132.08 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C22468829" (at 132.08 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "c9085df1-d270-5782-93c1-f730f6166ee8")) (pin "2" (uuid "7d147e3b-51ae-59ee-9beb-23425c785a2e")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "L2") (unit 1)))))
+(wire (pts (xy 132.08 180.34) (xy 132.08 177.8)) (stroke (width 0) (type default)) (uuid "947ff561-c93b-5c86-9fd6-18f2990e269c"))
+(label "BUCK_SW" (at 132.08 177.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "155bab18-5818-545e-b722-baac9f189fc2"))
+(wire (pts (xy 132.08 185.42) (xy 132.08 187.96)) (stroke (width 0) (type default)) (uuid "e99c2f0f-8610-5068-b19d-9000e5aed66f"))
+(label "AA_3V0" (at 132.08 187.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a428a894-adbb-5aa9-a989-90dfd25c20b8"))
+(symbol (lib_id "Device:R_Small") (at 152.4 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b7e6db8d-3e93-51c2-a62d-f76416a01dd6") (property "Reference" "R8" (at 154.8 181.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "66.5k 0.1%" (at 154.8 183.98 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 152.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/RT0402BRD0766K5L.pdf" (at 152.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 152.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "RT0402BRD0766K5L" (at 152.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "YAGEO" (at 152.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C852884" (at 152.4 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "ec4e8689-fc26-5de3-853a-f883f64b7dfa")) (pin "2" (uuid "9c3da512-b9f9-52b1-92b9-020c5cd94b19")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R8") (unit 1)))))
+(wire (pts (xy 152.4 180.34) (xy 152.4 177.8)) (stroke (width 0) (type default)) (uuid "8d8b5882-d4d9-5c29-8d12-40676d164c3c"))
+(label "AA_3V0" (at 152.4 177.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ce483b3b-56b2-50cc-a83c-a402dccbdc4d"))
+(wire (pts (xy 152.4 185.42) (xy 152.4 187.96)) (stroke (width 0) (type default)) (uuid "db244737-a0df-5781-b9b0-41b7ba446b98"))
+(label "BUCK_FB" (at 152.4 187.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1798ab9c-8f3e-5b9d-af2d-fcc6f5db38d4"))
+(symbol (lib_id "Device:R_Small") (at 152.4 218.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "35229daf-6b44-54b5-8817-f1c69f5d189e") (property "Reference" "R9" (at 154.8 217.34 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "16.5k 0.1%" (at 154.8 219.54 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 152.4 218.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/Viking-ARG.pdf" (at 152.4 218.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 152.4 218.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "ARG02BTC1652" (at 152.4 218.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Viking Tech" (at 152.4 218.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C2441158" (at 152.4 218.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "e5860f37-2519-5adb-8023-9007a6241655")) (pin "2" (uuid "c3b37f52-85cf-5dbd-a3eb-ed48dc695b7c")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "R9") (unit 1)))))
+(wire (pts (xy 152.4 215.9) (xy 152.4 213.36)) (stroke (width 0) (type default)) (uuid "e42ff6cd-9e92-57a2-ac26-7c475e3ab1f1"))
+(label "BUCK_FB" (at 152.4 213.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a1e1e2b6-a01e-5671-88a5-f0e71f90856f"))
+(wire (pts (xy 152.4 220.98) (xy 152.4 223.52)) (stroke (width 0) (type default)) (uuid "35ae0620-c33c-5120-9b67-e6085a92b353"))
+(symbol (lib_id "power:GND") (at 152.4 223.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "92646835-37e1-528f-9b02-4020d4b81462") (property "Reference" "#PWR16" (at 152.4 223.52 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 150.5 227.32 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "b6c77290-6702-5bb6-afcc-5034928bfe20")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR16") (unit 1)))))
+(symbol (lib_id "Device:C_Small") (at 193.04 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "67fae61f-d130-5e08-bfcc-b85d6018874f") (property "Reference" "C9" (at 195.44 181.78 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF 25V X5R" (at 195.44 183.98 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 193.04 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/CL21A226MAQNNNE.pdf" (at 193.04 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 193.04 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "CL21A226MAQNNNE" (at 193.04 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Samsung" (at 193.04 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C45783" (at 193.04 182.88 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "817b9766-ed4b-5718-a936-fef56153cbff")) (pin "2" (uuid "65e943b6-ff74-5773-825a-ed5474a0b161")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "C9") (unit 1)))))
+(wire (pts (xy 193.04 180.34) (xy 193.04 177.8)) (stroke (width 0) (type default)) (uuid "af0cbc6b-fe4f-518c-9068-f2d4145292fb"))
+(label "AA_3V0" (at 193.04 177.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "52d0a4e9-2f1d-50e5-9e97-a407671433d4"))
+(wire (pts (xy 193.04 185.42) (xy 193.04 187.96)) (stroke (width 0) (type default)) (uuid "6d915695-eb15-5bcd-8ea0-428749edbec8"))
+(symbol (lib_id "power:GND") (at 193.04 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "56f54bad-77cd-575b-b273-29043fa44fd2") (property "Reference" "#PWR17" (at 193.04 187.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 191.14 191.76 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "879c9fe6-9c31-50fb-802f-de50f32c474c")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR17") (unit 1)))))
+(symbol (lib_id "Device:D_TVS") (at 213.36 182.88 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "43e25e53-f38b-5e40-85d6-d990b01ed9ab") (property "Reference" "D2" (at 215.76 181.78 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PTVS5V5D1BLYL" (at 215.76 183.98 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_SON:Nexperia_SOD882" (at 213.36 182.88 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "../../datasheets/PTVS5V5D1BL.pdf" (at 213.36 182.88 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 213.36 182.88 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "MPN" "PTVS5V5D1BLYL" (at 213.36 182.88 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Manufacturer" "Nexperia" (at 213.36 182.88 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "LCSC" "C553450" (at 213.36 182.88 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "7f0de06f-345a-529d-b123-cc72e2b64996")) (pin "2" (uuid "cf6fe5a3-d190-53de-9b6f-a7c922561be3")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "D2") (unit 1)))))
+(wire (pts (xy 213.36 179.07) (xy 213.36 176.53)) (stroke (width 0) (type default)) (uuid "8719913a-0cca-506e-816c-8769fe50bb2f"))
+(label "AA_3V0" (at 213.36 176.53 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7a92f5ba-f024-5426-910d-20b3b767f390"))
+(wire (pts (xy 213.36 186.69) (xy 213.36 189.23)) (stroke (width 0) (type default)) (uuid "ef5347b5-6893-5418-9016-88d6fd996f6c"))
+(symbol (lib_id "power:GND") (at 213.36 189.23 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "372519dd-f25f-5ab4-85b6-647f5848b607") (property "Reference" "#PWR18" (at 213.36 189.23 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 211.46 193.03 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "030955e5-8e38-5360-aa59-f054aea118a1")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR18") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 276.86 172.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "8913d264-6836-53f1-8878-f33fd90f0f99") (property "Reference" "J6" (at 279.06 169.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "AA+" (at 279.06 171.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm" (at 276.86 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 276.86 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 276.86 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "90c8ea17-4f58-5ed9-87bd-1c7418c1fbb5")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J6") (unit 1)))))
+(wire (pts (xy 276.86 172.72) (xy 276.86 175.26)) (stroke (width 0) (type default)) (uuid "6dfa03f3-2973-51cc-8966-5efb2ae5f499"))
+(label "AA_3V0" (at 276.86 175.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a20e48d9-deae-5acc-86d6-b253a25991f6"))
+(symbol (lib_id "Connector:TestPoint") (at 299.72 172.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "66417d38-7bbf-5b5c-ad5e-7fb199270675") (property "Reference" "J7" (at 301.92 169.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "AA-" (at 301.92 171.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm" (at 299.72 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 299.72 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 299.72 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "5188023b-1ca1-5788-b76b-be94f0a3385e")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J7") (unit 1)))))
+(wire (pts (xy 299.72 172.72) (xy 299.72 175.26)) (stroke (width 0) (type default)) (uuid "a7d72f5d-36e4-565e-ba97-d5c35015f5db"))
+(symbol (lib_id "power:GND") (at 299.72 175.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4d20f1c4-ced8-568a-98ba-aad810691d2f") (property "Reference" "#PWR19" (at 299.72 175.26 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 297.82 179.06 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "f433b3dd-9d18-574f-9b32-1e79141e1d13")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR19") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 322.58 172.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e6824920-5a75-51d9-9de3-d855ed87fee2") (property "Reference" "J8" (at 324.78 169.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "SCL" (at 324.78 171.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm" (at 322.58 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 322.58 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 322.58 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "f9f84c8d-670e-5563-a9e3-49816ba55008")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J8") (unit 1)))))
+(wire (pts (xy 322.58 172.72) (xy 322.58 175.26)) (stroke (width 0) (type default)) (uuid "5051a9d4-7629-5a0b-b484-4f0039c36a95"))
+(label "CTRL_SCL" (at 322.58 175.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3b48bfb3-4b03-53ec-b7d8-17041b540ca0"))
+(symbol (lib_id "Connector:TestPoint") (at 345.44 172.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "de7e6d44-d812-555d-946a-8105358d02c5") (property "Reference" "J9" (at 347.64 169.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "SDA" (at 347.64 171.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm" (at 345.44 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 345.44 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 345.44 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "1ac34c2f-c767-5e97-bc7c-cb78c34daca9")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J9") (unit 1)))))
+(wire (pts (xy 345.44 172.72) (xy 345.44 175.26)) (stroke (width 0) (type default)) (uuid "4bcf8716-8a8f-5603-b899-65bd71172973"))
+(label "CTRL_SDA" (at 345.44 175.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f7243267-3102-5930-9b2e-d7c8153bfdab"))
+(symbol (lib_id "Connector:TestPoint") (at 368.3 172.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "8305743a-a4af-540b-95de-1e21f63e301a") (property "Reference" "J10" (at 370.5 169.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PNC" (at 370.5 171.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm" (at 368.3 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 368.3 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 368.3 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "38ee24d2-7c57-5f01-967c-4b99f4484264")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "J10") (unit 1)))))
+(no_connect (at 368.3 172.72) (uuid "078d8a3c-f2a0-5cef-823b-705f91b416e5"))
+(symbol (lib_id "Jumper:SolderJumper_2_Open") (at 279.4 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "ed61fb7c-b475-5244-bcb7-af243cbc4c57") (property "Reference" "JP1" (at 276.9 210.36 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "open" (at 276.9 216.36 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm" (at 279.4 213.36 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 279.4 213.36 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 279.4 213.36 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "f2f8aaf1-58eb-5627-ac16-769b0d7a08c7")) (pin "2" (uuid "3fd34fb3-44d1-589d-a773-1f9179018d13")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "JP1") (unit 1)))))
+(wire (pts (xy 274.32 213.36) (xy 271.78 213.36)) (stroke (width 0) (type default)) (uuid "0796fdae-f5df-56c4-8a7c-c0d8d01c8e5d"))
+(label "CHG_SCL" (at 271.78 213.36 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6140f113-9f90-5bcd-b5ce-a3c8cef1e987"))
+(wire (pts (xy 284.48 213.36) (xy 287.02 213.36)) (stroke (width 0) (type default)) (uuid "11b9e18e-4155-5819-b616-eda74dceb2a7"))
+(label "CTRL_SCL" (at 287.02 213.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a272ec6f-ebc3-5308-9ec7-674ce7ee4249"))
+(symbol (lib_id "Jumper:SolderJumper_2_Open") (at 350.52 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "40576574-8c31-5015-90c9-2a906ea506b1") (property "Reference" "JP2" (at 348.02 210.36 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "open" (at 348.02 216.36 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm" (at 350.52 213.36 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Datasheet" "" (at 350.52 213.36 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Description" "" (at 350.52 213.36 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "45803425-2c09-5ec0-9e9c-39ae9f7d5c2c")) (pin "2" (uuid "48506b44-9f0f-517b-94f4-db50bf7cd457")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "JP2") (unit 1)))))
+(wire (pts (xy 345.44 213.36) (xy 342.9 213.36)) (stroke (width 0) (type default)) (uuid "223d8d57-5af5-5534-8efa-b07d876bc48c"))
+(label "CHG_SDA" (at 342.9 213.36 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "08694a77-d9d1-5a1b-a27e-f32be712f1d2"))
+(wire (pts (xy 355.6 213.36) (xy 358.14 213.36)) (stroke (width 0) (type default)) (uuid "b952363d-ada9-51d1-9ca3-52b56a09a265"))
+(label "CTRL_SDA" (at 358.14 213.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "797768ee-aaae-538b-8cb8-003fb628a916"))
+(symbol (lib_id "power:PWR_FLAG") (at 391.16 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b1d005b8-f020-5f16-9acd-9d20eaa8f242") (property "Reference" "#FLG01" (at 391.16 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PWR_FLAG" (at 387.16 169.72 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "c35da84f-2950-5fb2-968e-5d0e25712335")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#FLG01") (unit 1)))))
+(wire (pts (xy 391.16 172.72) (xy 391.16 175.26)) (stroke (width 0) (type default)) (uuid "edbfd36c-1431-5553-828d-c1eed65ace30"))
+(label "CTRL_5V" (at 391.16 175.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "97008be4-55c2-55ed-adc6-f3918b048a32"))
+(symbol (lib_id "power:PWR_FLAG") (at 391.16 193.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e2e40c2e-f0d2-5712-9235-3da8939973a7") (property "Reference" "#FLG02" (at 391.16 193.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PWR_FLAG" (at 387.16 190.04 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "873f95c1-01be-58ab-889f-8ac9fa9cded9")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#FLG02") (unit 1)))))
+(wire (pts (xy 391.16 193.04) (xy 391.16 195.58)) (stroke (width 0) (type default)) (uuid "cce46e1a-4be8-5c89-a358-f4cc24ade7d0"))
+(symbol (lib_id "power:GND") (at 391.16 195.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4cb78c2b-95e6-5428-815e-6587766863dc") (property "Reference" "#PWR20" (at 391.16 195.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "GND" (at 389.26 199.38 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "97ee1079-0f92-5828-9179-1b24f67a7916")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#PWR20") (unit 1)))))
+(symbol (lib_id "power:PWR_FLAG") (at 391.16 35.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e77afec5-44af-5a04-b3ef-3105acec5950") (property "Reference" "#FLG03" (at 391.16 35.56 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PWR_FLAG" (at 387.16 32.56 0) (effects (font (size 1.27 1.27)) (justify left))) (pin "1" (uuid "2a798ec4-df53-541e-8823-4fb6be2d4db6")) (instances (project "xbox-pack" (path "/d311b8e7-e3db-53b0-94fd-81249666ef98" (reference "#FLG03") (unit 1)))))
+(wire (pts (xy 391.16 35.56) (xy 391.16 38.1)) (stroke (width 0) (type default)) (uuid "dc282f85-af24-5877-8b9f-45178c774723"))
+(label "CELL_N" (at 391.16 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8743521d-35fa-5f4f-8c7f-18007d81d700"))
+(rectangle (start 12.7 12.7) (end 231.14 139.7) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "655bcbc3-1eae-5812-9fe1-1e0808160f4e"))
+(text "CHARGER  5V in, 500mA limit, 4.20V 0.49A" (exclude_from_sim no) (at 15.24 16.256 0) (effects (font (size 2 2) (bold yes)) (justify left)) (uuid "9cf7515c-e058-5582-8b13-61510a1bb4dd"))
+(rectangle (start 238.76 12.7) (end 401.32 139.7) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "36009525-b0e0-5a2b-9cd9-10e816aa00f6"))
+(text "PROTECTION  1A fuse per cell, 4.275V / 2.8V" (exclude_from_sim no) (at 241.3 16.256 0) (effects (font (size 2 2) (bold yes)) (justify left)) (uuid "03d34abc-c21d-5e9c-ac85-6ff4342df2c1"))
+(rectangle (start 12.7 248.92) (end 231.14 281.94) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "5160cc75-c3e8-57c4-baca-a381f4784cf5"))
+(text "PROTECTOR  recovery and bias" (exclude_from_sim no) (at 15.24 252.476 0) (effects (font (size 2 2) (bold yes)) (justify left)) (uuid "d2dbffde-d437-5d19-bdb5-930b68aafec8"))
+(rectangle (start 12.7 147.32) (end 231.14 243.84) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "8deac010-7114-5862-8920-bb5c44f922cf"))
+(text "BUCK  3.01V, always on" (exclude_from_sim no) (at 15.24 150.876 0) (effects (font (size 2 2) (bold yes)) (justify left)) (uuid "666a10d2-c770-59e1-a744-26791a81325c"))
+(rectangle (start 238.76 147.32) (end 401.32 243.84) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "64edfed6-faa3-524f-a29d-2af00ad0f3ad"))
+(text "CONTACTS  controller bay side" (exclude_from_sim no) (at 241.3 150.876 0) (effects (font (size 2 2) (bold yes)) (justify left)) (uuid "6a5965f3-f0df-57c6-94c9-d5ce63cc31ac"))
+(sheet_instances (path "/" (page "1"))) (embedded_fonts no))

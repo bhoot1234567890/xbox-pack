@@ -1,0 +1,157 @@
+#pragma experiment("TRAITS")
+#pragma experiment("INSTANCE_TRAITS")
+
+"""
+1S2P protection: one fuse per 14500, BQ29700 protector, CSD87313DMS low-side switch pair.
+Cell negative (CELL_N) is NOT system ground; Q1 and the 50mR sense resistor sit between them.
+"""
+
+import ElectricPower
+import has_designator
+import has_net_name
+
+from "../parts/Package_SON/parts.ato" import IC_BQ29700_C183096
+from "../parts/Pack_Custom/parts.ato" import Q_CSD87313DMS_C2863848
+from "../parts/Fuse/parts.ato" import F_0402_1A_C136321
+from "../parts/Resistor_SMD/parts.ato" import R_0402_2k_C4109
+from "../parts/Resistor_SMD/parts.ato" import R_0603_2k7_C13167
+from "../parts/Resistor_SMD/parts.ato" import R_2512_50mR_C413486
+from "../parts/Resistor_SMD/parts.ato" import R_0402_1M27_C423247
+from "../parts/Resistor_SMD/parts.ato" import R_0402_12k_C25752
+from "../parts/Capacitor_SMD/parts.ato" import C_0402_1uF_C52923
+from "../parts/Capacitor_SMD/parts.ato" import C_0805_22uF_C45783
+from "../parts/TestPoint/parts.ato" import Pad_3x3mm
+from "../parts/Resistor_SMD/parts.ato" import R_0402_820k_C67558
+from "../parts/Resistor_SMD/parts.ato" import R_0402_402k_C25785
+from "../parts/Resistor_SMD/parts.ato" import R_0402_10M_C26082
+from "../parts/Pack_Custom/parts.ato" import D_B5817WS_C114023
+
+module Protection:
+    vbat = new ElectricPower
+
+    u2 = new IC_BQ29700_C183096
+    q1 = new Q_CSD87313DMS_C2863848
+    f1 = new F_0402_1A_C136321
+    f2 = new F_0402_1A_C136321
+    r6 = new R_0402_2k_C4109
+    r7 = new R_0603_2k7_C13167
+    r11 = new R_2512_50mR_C413486
+    r12 = new R_0402_1M27_C423247
+    r13 = new R_0402_12k_C25752
+    c11 = new C_0402_1uF_C52923
+    r14 = new R_0402_820k_C67558
+    r15 = new R_0402_402k_C25785
+    r16 = new R_0402_10M_C26082
+    c12 = new C_0402_1uF_C52923
+    d3 = new D_B5817WS_C114023
+    c13 = new C_0805_22uF_C45783
+    c14 = new C_0402_1uF_C52923
+    c7 = new C_0805_22uF_C45783
+    j1 = new Pad_3x3mm
+    j2 = new Pad_3x3mm
+    j3 = new Pad_3x3mm
+    j4 = new Pad_3x3mm
+
+    trait u2 has_designator<designator="U2">
+    trait q1 has_designator<designator="Q1">
+    trait f1 has_designator<designator="F1">
+    trait f2 has_designator<designator="F2">
+    trait r6 has_designator<designator="R6">
+    trait r7 has_designator<designator="R7">
+    trait r11 has_designator<designator="R11">
+    trait r12 has_designator<designator="R12">
+    trait r13 has_designator<designator="R13">
+    trait c11 has_designator<designator="C11">
+    trait r14 has_designator<designator="R14">
+    trait r15 has_designator<designator="R15">
+    trait r16 has_designator<designator="R16">
+    trait c12 has_designator<designator="C12">
+    trait d3 has_designator<designator="D3">
+    trait c13 has_designator<designator="C13">
+    trait c14 has_designator<designator="C14">
+    trait c7 has_designator<designator="C7">
+    trait j1 has_designator<designator="J1">
+    trait j2 has_designator<designator="J2">
+    trait j3 has_designator<designator="J3">
+    trait j4 has_designator<designator="J4">
+
+    signal cell1_p
+    signal cell2_p
+    signal cell_n
+    signal fet_s2
+    signal fet_mid
+    signal gate_dsg
+    signal gate_chg
+    signal prot_bat
+    signal cout
+    signal vm_filter
+    trait cout has_net_name<name="PROT_COUT">
+    trait vm_filter has_net_name<name="VM_FILTER">
+    signal prot_vm
+    trait cell1_p has_net_name<name="CELL1_P">
+    trait cell2_p has_net_name<name="CELL2_P">
+    trait cell_n has_net_name<name="CELL_N">
+    trait fet_s2 has_net_name<name="FET_S2">
+    trait fet_mid has_net_name<name="FET_MID">
+    trait gate_dsg has_net_name<name="GATE_DSG">
+    trait gate_chg has_net_name<name="GATE_CHG">
+    trait prot_bat has_net_name<name="PROT_BAT">
+    trait prot_vm has_net_name<name="PROT_VM">
+
+    # Welded tabs: J1/J2 = cell 1 +/-, J3/J4 = cell 2 +/-
+    cell1_p ~ j1.contact
+    cell1_p ~ f1.p1
+    f1.p2 ~ vbat.hv
+    cell2_p ~ j3.contact
+    cell2_p ~ f2.p1
+    f2.p2 ~ vbat.hv
+    cell_n ~ j2.contact
+    cell_n ~ j4.contact
+
+    # Discharge FET on the cell side, charge FET on the pack side
+    cell_n ~ q1.s1
+    gate_dsg ~ u2.dout
+    gate_dsg ~ q1.g1
+    fet_mid ~ q1.d
+    # Limit charge coupled back into COUT during discharge cutoff.
+    cout ~ u2.cout
+    cout ~ r12.p1
+    r12.p2 ~ gate_chg
+    gate_chg ~ q1.g2
+    # U2 senses the drop from S1 through both FETs and R11 to PACK-.
+    fet_s2 ~ q1.s2
+    fet_s2 ~ r11.p1
+    r11.p2 ~ vbat.lv
+
+    # Protector sense and supply filter
+    vbat.hv ~ r6.p1
+    r6.p2 ~ prot_bat
+    prot_bat ~ u2.bat
+    prot_bat ~ c7.p1
+    c7.p2 ~ cell_n
+    prot_bat ~ c13.p1
+    c13.p2 ~ cell_n
+    cell_n ~ u2.vss
+    prot_vm ~ u2.v_minus
+    prot_vm ~ r7.p1
+    r7.p2 ~ vbat.lv
+    # R13 and C11 || C12 || C14 attenuate the rising PACK- step.
+    prot_vm ~ r13.p1
+    r13.p2 ~ vm_filter
+    vm_filter ~ c11.p1
+    c11.p2 ~ cell_n
+    vm_filter ~ c12.p1
+    c12.p2 ~ cell_n
+    vm_filter ~ c14.p1
+    c14.p2 ~ cell_n
+    # COUT bias returns to filtered V- to avoid a continuous cell drain during UV.
+    # Include its positive sense offset in both current-trip checks.
+    cout ~ r14.p1
+    r14.p2 ~ vm_filter
+    gate_dsg ~ r15.p1
+    r15.p2 ~ cell_n
+    gate_dsg ~ r16.p1
+    r16.p2 ~ prot_bat
+    # Fast BAT recharge after Q1 opens. Both feeds are downstream of both fuses.
+    vbat.hv ~ d3.anode
+    d3.cathode ~ prot_bat

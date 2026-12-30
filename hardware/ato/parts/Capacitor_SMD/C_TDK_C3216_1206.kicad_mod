@@ -1,0 +1,17 @@
+(footprint "C_TDK_C3216_1206"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "TDK C3216 X5R 100uF, 2.0 mm gap, 1.0 by 1.55 mm reflow lands")
+	(attr smd)
+	(property "Reference" "REF**" (at 0 -1.6) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+	(property "Value" "C_TDK_C3216_1206" (at 0 1.6) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(fp_rect (start -1.6 -0.8) (end 1.6 0.8) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+	(fp_rect (start -2.2 -1.1) (end 2.2 1.1) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(fp_line (start -0.65 -0.93) (end 0.65 -0.93) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(pad "1" smd roundrect (at -1.5 0) (size 1 1.55) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1))
+	(fp_line (start -0.65 0.93) (end 0.65 0.93) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(pad "2" smd roundrect (at 1.5 0) (size 1 1.55) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1))
+)

@@ -1,0 +1,18 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component Q_FS8205A_C2830320:
+    """dual N-MOSFET, common drain, 20V 6A (TECH PUBLIC FS8205A, LCSC C2830320)."""
+    trait is_atomic_part<manufacturer="TECH PUBLIC", partnumber="FS8205A", footprint="SOT-23-6.kicad_mod", symbol="Q_FS8205A_C2830320.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C2830320", manufacturer="TECH PUBLIC", partno="FS8205A">
+    trait has_designator_prefix<prefix="Q">
+    signal s1 ~ pin 1
+    signal d ~ pin 2
+    signal s2 ~ pin 3
+    signal g2 ~ pin 4
+    d ~ pin 5
+    signal g1 ~ pin 6

@@ -1,0 +1,163 @@
+#pragma experiment("TRAITS")
+#pragma experiment("INSTANCE_TRAITS")
+
+"""
+BQ24250 charger with power path, fed only from the controller's 5V bay contact.
+Runs standalone: EN1=EN2=0 gives 500mA input limit and 4.36V VIN_DPM (datasheet Table 1).
+"""
+
+import ElectricPower
+import has_designator
+import has_net_name
+
+from "../parts/Package_DFN_QFN/parts.ato" import IC_BQ24250_C180432
+from "../parts/Package_SON/parts.ato" import TVS_PTVS5V5D1BL_C553450
+from "../parts/Pack_Custom/parts.ato" import L_2016_1uH_C22468829
+from "../parts/Capacitor_SMD/parts.ato" import C_0402_1uF_C52923
+from "../parts/Capacitor_SMD/parts.ato" import C_0402_33nF_C326974
+from "../parts/Capacitor_SMD/parts.ato" import C_0603_4u7_C19666
+from "../parts/Capacitor_SMD/parts.ato" import C_0603_10uF_C96446
+from "../parts/Capacitor_SMD/parts.ato" import C_1206_100uF_C883598
+from "../parts/Resistor_SMD/parts.ato" import R_0402_510R_C25123
+from "../parts/Resistor_SMD/parts.ato" import R_0402_7k32_C2684542
+from "../parts/Resistor_SMD/parts.ato" import R_0402_16k5_C2441158
+from "../parts/Resistor_SMD/parts.ato" import R_0402_10k_C25744
+from "../parts/TestPoint/parts.ato" import NTC_10k_B3950_C5439706
+from "../parts/TestPoint/parts.ato" import Pad_1p5mm
+from "../parts/Jumper/parts.ato" import SolderJumper_Open
+
+module Charger:
+    vbus = new ElectricPower
+    vbat = new ElectricPower
+    vsys = new ElectricPower
+    logic = new ElectricPower
+    signal ctrl_scl
+    signal ctrl_sda
+
+    u1 = new IC_BQ24250_C180432
+    d1 = new TVS_PTVS5V5D1BL_C553450
+    l1 = new L_2016_1uH_C22468829
+    c1 = new C_0603_10uF_C96446
+    c2 = new C_0402_1uF_C52923
+    c3 = new C_0402_33nF_C326974
+    c4 = new C_0402_1uF_C52923
+    c5 = new C_1206_100uF_C883598
+    c6 = new C_0603_4u7_C19666
+    r1 = new R_0402_510R_C25123
+    r2 = new R_0402_7k32_C2684542
+    r3 = new R_0402_16k5_C2441158
+    r4 = new R_0402_10k_C25744
+    r5 = new R_0402_10k_C25744
+    th1 = new NTC_10k_B3950_C5439706
+    jp1 = new SolderJumper_Open
+    jp2 = new SolderJumper_Open
+    tp1 = new Pad_1p5mm
+
+    trait u1 has_designator<designator="U1">
+    trait d1 has_designator<designator="D1">
+    trait l1 has_designator<designator="L1">
+    trait c1 has_designator<designator="C1">
+    trait c2 has_designator<designator="C2">
+    trait c3 has_designator<designator="C3">
+    trait c4 has_designator<designator="C4">
+    trait c5 has_designator<designator="C5">
+    trait c6 has_designator<designator="C6">
+    trait r1 has_designator<designator="R1">
+    trait r2 has_designator<designator="R2">
+    trait r3 has_designator<designator="R3">
+    trait r4 has_designator<designator="R4">
+    trait r5 has_designator<designator="R5">
+    trait th1 has_designator<designator="TH1">
+    trait jp1 has_designator<designator="JP1">
+    trait jp2 has_designator<designator="JP2">
+    trait tp1 has_designator<designator="TP1">
+
+    signal pmid
+    signal sw
+    signal boot
+    signal ldo
+    signal ts
+    signal iset
+    signal scl
+    signal sda
+    signal stat
+    trait pmid has_net_name<name="CHG_PMID">
+    trait sw has_net_name<name="CHG_SW">
+    trait boot has_net_name<name="CHG_BOOT">
+    trait ldo has_net_name<name="CHG_LDO">
+    trait ts has_net_name<name="CHG_TS">
+    trait iset has_net_name<name="CHG_ISET">
+    trait scl has_net_name<name="CHG_SCL">
+    trait sda has_net_name<name="CHG_SDA">
+    trait stat has_net_name<name="CHG_STAT">
+
+    vbus.lv ~ vbat.lv
+    vbus.lv ~ vsys.lv
+    vbus.lv ~ logic.lv
+
+    # Input
+    vbus.hv ~ u1.vin
+    vbus.hv ~ c1.p1
+    c1.p2 ~ vbus.lv
+    vbus.hv ~ d1.p1
+    d1.p2 ~ vbus.lv
+    pmid ~ u1.pmid
+    pmid ~ c2.p1
+    c2.p2 ~ vbus.lv
+
+    # Switching stage
+    sw ~ u1.sw
+    sw ~ l1.p1
+    l1.p2 ~ vsys.hv
+    boot ~ u1.boot
+    boot ~ c3.p1
+    c3.p2 ~ sw
+    vsys.hv ~ u1.sys
+    vsys.hv ~ c5.p1
+    c5.p2 ~ vbus.lv
+    vbat.hv ~ u1.bat
+    vbat.hv ~ c6.p1
+    c6.p2 ~ vbus.lv
+
+    # BQ24250 p. 11, ICHG = 250 / 510R = 0.490 A, EN straps still limit input.
+    iset ~ u1.iset
+    iset ~ r1.p1
+    r1.p2 ~ vbus.lv
+
+    # BQ24250 p. 13: keep an open sensor above 60.4% (cold) and below 70%
+    # (TS disable) across tolerance and drift. See Viking-ARG.pdf pp. 2-3.
+    ldo ~ u1.ldo
+    ldo ~ c4.p1
+    c4.p2 ~ vbus.lv
+    ldo ~ r2.p1
+    r2.p2 ~ ts
+    ts ~ u1.ts
+    ts ~ r3.p1
+    r3.p2 ~ vbus.lv
+    ts ~ th1.p1
+    th1.p2 ~ vbus.lv
+
+    # Strapped low: charge enabled, 500mA input limit, default ILIM and VDPM
+    vbus.lv ~ u1.ce_n
+    vbus.lv ~ u1.en1
+    vbus.lv ~ u1.en2
+    vbus.lv ~ u1.ilim
+    vbus.lv ~ u1.vdpm
+    vbus.lv ~ u1.agnd
+    vbus.lv ~ u1.pgnd
+    vbus.lv ~ u1.ep
+
+    # I2C isolated from the controller unless JP1/JP2 are bridged
+    scl ~ u1.scl
+    scl ~ r4.p1
+    r4.p2 ~ logic.hv
+    sda ~ u1.sda
+    sda ~ r5.p1
+    r5.p2 ~ logic.hv
+    jp1.p1 ~ scl
+    jp1.p2 ~ ctrl_scl
+    jp2.p1 ~ sda
+    jp2.p2 ~ ctrl_sda
+
+    stat ~ u1.stat
+    stat ~ tp1.contact

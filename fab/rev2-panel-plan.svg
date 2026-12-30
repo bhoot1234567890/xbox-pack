@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="1130" viewBox="0 0 1360 1130" role="img" aria-labelledby="title desc">
+  <title id="title">Rev 2B main power board, 20-up assembly panel proposal</title>
+  <desc id="desc">Two columns of ten boards face the same way. Each has diagonal support tabs on its long edges. All perforations lie in sacrificial material. Route both tabs flush after assembly. All dimensions are millimetres. For supplier review only.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#122d40}
+    .h1{font-weight:700;font-size:37px;letter-spacing:-0.8px}
+    .k{font-weight:700;font-size:14px;letter-spacing:2px;fill:#126e61}
+    .head{font-weight:700;font-size:21px}
+    .small{font-size:16px}
+    .dim{font-size:16px;font-weight:600;text-anchor:middle}
+    .unit{font-size:2.15px;text-anchor:middle;letter-spacing:.2px;font-weight:600;fill:#fff}
+    .edge{stroke:#163e57;stroke-width:1.15;fill:none}
+    .guide{stroke:#78909d;stroke-width:1;fill:none}
+    .arrow{stroke:#1f465c;stroke-width:1;fill:none;marker-start:url(#arrow);marker-end:url(#arrow)}
+    .note{font-size:15px;fill:#4b6575}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#1f465c" d="M0 0L8 4L0 8Z"/></marker>
+    <g id="tab">
+      <path fill="#edb257" d="M-3.4 0A.8 .8 0 0 1 -3.4 1.6H3.4A.8 .8 0 0 1 3.4 0Z"/>
+      <g fill="#fff" stroke="#8f5713" stroke-width=".025">
+        <circle cx="-1.9" cy=".8" r=".3"/><circle cx="-.95" cy=".8" r=".3"/><circle cx="0" cy=".8" r=".3"/><circle cx=".95" cy=".8" r=".3"/><circle cx="1.9" cy=".8" r=".3"/>
+      </g>
+    </g>
+    <g id="pcb">
+      <rect x="-25.6" y="-6.6" width="51.2" height="13.2" rx=".8" fill="#fff"/>
+      <use xlink:href="#tab" transform="translate(-13.55 -5) scale(1 -1)"/>
+      <use xlink:href="#tab" transform="translate(15.3 5)"/>
+      <rect x="-24" y="-5" width="48" height="10" rx=".5" fill="#16776a"/>
+      <path d="M-20.4 -.95L-21.65 0L-20.4 .95" fill="none" stroke="#c5fff3" stroke-width=".37"/>
+      <path d="M-17.25 -5H-9.85M11.6 5H19" stroke="#fef2d4" stroke-dasharray=".6 .4" stroke-width=".14"/>
+    </g>
+    <g id="fid"><circle r="1.5" fill="#ffffff"/><circle r=".5" fill="#18455c"/></g>
+    <g id="hole"><circle r=".724" fill="#18455c"/><circle r=".576" fill="#fff"/></g>
+  </defs>
+  <rect width="1360" height="1130" fill="#fff"/>
+  <text x="49" y="42" class="k">REV 2B   /   MAIN POWER BOARD</text>
+  <text x="48" y="90" class="h1">20-up routed assembly panel</text>
+  <text x="1307" y="49" text-anchor="end" class="k">CAM REVIEW REQUIRED</text>
+  <text x="1307" y="83" text-anchor="end" class="small">Front view  ·  Dimensions in mm  ·  All boards at 0°</text>
+  <path d="M48 113H1310" class="guide"/>
+  <path class="guide" d="M90 145V180M690 145V180M45 188H82M45 988H82"/>
+  <path class="arrow" d="M90 154H690M54 188V988"/>
+  <text x="390" y="147" class="dim">120</text>
+  <text transform="translate(44 588) rotate(-90)" class="dim">160</text>
+  <g transform="translate(90 188) scale(5)">
+    <rect width="120" height="160" fill="#bdd4dc" stroke="#54778a" stroke-width=".18"/>
+    <use xlink:href="#fid" x="3.85" y="3.85"/><use xlink:href="#fid" x="116.15" y="3.85"/><use xlink:href="#fid" x="3.85" y="156.15"/>
+    <use xlink:href="#hole" x="3.85" y="8"/><use xlink:href="#hole" x="116.15" y="8"/>
+    <use xlink:href="#hole" x="116.15" y="152"/>
+    <g transform="translate(33.4 11.6)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A01</text></g>
+    <g transform="translate(86.6 11.6)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B01</text></g>
+    <g transform="translate(33.4 26.8)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A02</text></g>
+    <g transform="translate(86.6 26.8)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B02</text></g>
+    <g transform="translate(33.4 42.0)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A03</text></g>
+    <g transform="translate(86.6 42.0)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B03</text></g>
+    <g transform="translate(33.4 57.2)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A04</text></g>
+    <g transform="translate(86.6 57.2)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B04</text></g>
+    <g transform="translate(33.4 72.4)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A05</text></g>
+    <g transform="translate(86.6 72.4)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B05</text></g>
+    <g transform="translate(33.4 87.6)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A06</text></g>
+    <g transform="translate(86.6 87.6)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B06</text></g>
+    <g transform="translate(33.4 102.8)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A07</text></g>
+    <g transform="translate(86.6 102.8)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B07</text></g>
+    <g transform="translate(33.4 118.0)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A08</text></g>
+    <g transform="translate(86.6 118.0)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B08</text></g>
+    <g transform="translate(33.4 133.2)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A09</text></g>
+    <g transform="translate(86.6 133.2)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B09</text></g>
+    <g transform="translate(33.4 148.4)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">A10</text></g>
+    <g transform="translate(86.6 148.4)"><use xlink:href="#pcb"/><text class="unit" x="0" y="0.75">B10</text></g>
+  </g>
+  <text x="90" y="1023" class="small">7.80 side rails   ·   5.00 end rails   ·   2.00 webs   ·   1.60 routed lanes</text>
+  <text x="90" y="1050" class="small">Three Ø1 fiducials and three Ø1.152 tooling holes on the side rails</text>
+  <text x="90" y="1077" class="note">Each white chevron points to the contact end. Labels are for review only.</text>
+  <path class="guide" d="M729 140V1084"/>
+  <text x="771" y="158" class="k">01   /   BOARD DATUM</text>
+  <text x="771" y="193" class="head">Two supports on opposite long edges</text>
+  <text x="771" y="222" class="small">The board centre is (0, 0). Positive y points down.</text>
+  <path d="M797 254V283M1277 254V283" class="guide"/>
+  <path d="M797 262H1277" class="arrow"/><text x="1037" y="255" class="dim">48</text>
+  <g transform="translate(1037 349) scale(10)"><use xlink:href="#pcb"/></g>
+  <path d="M1037 299V399M1028 349H1046" stroke="#c5fff3" stroke-width="1"/>
+  <path d="M790 299H768M790 399H768M901.5 280V320M1190 375V418" class="guide"/>
+  <path d="M776 299V399" class="arrow"/><text transform="translate(765 349) rotate(-90)" class="dim">10</text>
+  <g fill="white" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">
+    <text x="902" y="347" text-anchor="middle" style="fill:white">x = −13.55</text>
+    <text x="1190" y="350" text-anchor="middle" style="fill:white">x = +15.30</text>
+  </g>
+  <text x="771" y="452" class="small">Keep copper at least 0.60 inside the edge over each</text>
+  <text x="771" y="475" class="small">5.30-wide relief. Confirm both sides in the final plots.</text>
+  <path d="M771 504H1310" class="guide"/>
+  <text x="771" y="541" class="k">02   /   LOWER TAB DETAIL</text>
+  <text x="771" y="576" class="head">Perforations stay outside the finished board</text>
+  <text x="771" y="607" class="small">5 × Ø0.60 unplated holes on 0.95 centres</text>
+  <g transform="translate(1037 746) scale(60)">
+    <rect x="-4.2" y="-1.6" width="8.4" height="1.6" fill="#cbece4"/>
+    <path d="M-4.2 -1.6H4.2V-.32H2.65V-.6H-2.65V-.32H-4.2Z" fill="#16776a"/>
+    <use xlink:href="#tab"/>
+    <rect x="-4.2" y="1.6" width="8.4" height=".78" fill="#bdd4dc"/>
+    <path d="M-4.2 0H4.2" stroke="#172b43" stroke-width=".04" stroke-dasharray=".16 .095"/>
+  </g>
+  <text x="1037" y="689" class="dim" style="fill:#fff">Board interior</text>
+  <text x="1037" y="733" class="dim">Flush cut along finished edge</text>
+  <path class="guide" d="M881 793V930M1193 793V930M881 794H804M881 746H804"/>
+  <path class="arrow" d="M881 919H1193M815 746V794"/>
+  <text x="1037" y="875" class="dim">Sacrificial web</text>
+  <text x="1037" y="912" class="dim">5.20 neck</text>
+  <text x="788" y="775" class="dim">0.80</text>
+  <text x="771" y="969" class="small">Support each board during milling. Use a Ø1.20 cutter</text>
+  <text x="771" y="993" class="small">in the 1.60 lane. Never snap tabs beside the MLCCs.</text>
+  <text x="771" y="1049" class="note">Plan only. Confirm panel stiffness, hole positions and cutter</text>
+  <text x="771" y="1073" class="note">clearance with the assembler before fabrication.</text>
+</svg>

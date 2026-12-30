@@ -1,0 +1,44 @@
+Analyzer,Severity,Rule,Signals,Finding
+sch,warning,PU-001,CHG_SCL,U1 pin SCL (CHG_SCL) missing pull-up resistor
+sch,warning,PU-001,CHG_SDA,U1 pin SDA (CHG_SDA) missing pull-up resistor
+sch,warning,PU-001,CHG_STAT,U1 pin STAT (CHG_STAT) missing pull-up resistor
+sch,warning,RS-001,VBAT,VBAT has no declared source
+pcb,error,FD-001,,No fiducials on F.Cu (53 SMD components) (finest pad dim 0.25mm — BGA/fine-pitch QFN present)
+pcb,error,PM-002,,J1 is 0.15mm from board edge
+pcb,error,PM-002,,J2 is 0.12mm from board edge
+pcb,error,PM-002,,J3 is 0.15mm from board edge
+pcb,error,PM-002,,J4 is 0.15mm from board edge
+pcb,error,PM-002,,J8 is 0.22mm from board edge
+pcb,error,PM-002,,J9 is 0.22mm from board edge
+pcb,error,PM-002,,JP1 is 0.22mm from board edge
+pcb,error,PM-002,,JP2 is 0.22mm from board edge
+pcb,error,PM-002,,TP1 is 0.2mm from board edge
+pcb,warning,PM-002,,C2 is 0.54mm from board edge
+pcb,warning,PM-002,,C3 is 0.53mm from board edge
+pcb,warning,PM-002,,C4 is 0.51mm from board edge
+pcb,warning,PM-002,,F1 is 0.7mm from board edge
+pcb,warning,PM-002,,F2 is 0.7mm from board edge
+pcb,warning,PM-002,,R1 is 0.5mm from board edge
+pcb,warning,PM-002,,R15 is 0.73mm from board edge
+pcb,warning,PM-002,,R16 is 0.53mm from board edge
+pcb,warning,PM-002,,R2 is 0.5mm from board edge
+pcb,warning,PM-002,,R3 is 0.5mm from board edge
+pcb,warning,PM-002,,R4 is 0.53mm from board edge
+pcb,warning,TE-001,,Test point coverage: 1/32 nets (3%)
+pcb,warning,TV-001,/CELL_N,Thermal vias: Q1 insufficient (0/5 min)
+pcb,warning,TV-001,/FET_S2,Thermal vias: Q1 none (0/5 min)
+emc,warning,BE-002,,Incomplete ground pour at board edges
+emc,warning,GP-001,/CHG_LDO,Signal has partial reference plane gap
+emc,warning,GP-001,/CELL_N,Signal has partial reference plane gap
+emc,warning,GP-001,/CTRL_5V,Signal has partial reference plane gap
+emc,warning,GP-001,/CHG_TS,Signal has partial reference plane gap
+emc,warning,GP-004,GND,Low ground plane fill ratio
+emc,warning,GP-004,GND,Low ground plane fill ratio
+emc,warning,RP-001,/CELL_N,Missing stitching via at layer transition: /CELL_N
+emc,warning,RP-001,/CHG_LDO,Missing stitching via at layer transition: /CHG_LDO
+emc,warning,RP-001,/CHG_SCL,Missing stitching via at layer transition: /CHG_SCL
+emc,warning,RP-001,/CHG_SDA,Missing stitching via at layer transition: /CHG_SDA
+emc,warning,RP-001,/CHG_SW,Missing stitching via at layer transition: /CHG_SW
+emc,warning,RP-001,/CHG_TS,Missing stitching via at layer transition: /CHG_TS
+emc,warning,RP-001,/VM_FILTER,Missing stitching via at layer transition: /VM_FILTER
+emc,warning,SW-001,,U3 harmonics in 30-88 MHz band

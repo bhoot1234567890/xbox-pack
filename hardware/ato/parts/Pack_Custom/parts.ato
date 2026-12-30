@@ -1,0 +1,57 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+# TI SLVSDG1C p. 3, Pin Functions, SOT563-6. DRL with PG.
+component IC_TLV62569P_C398364:
+    """2 A synchronous buck with power save and 100% duty cycle."""
+    trait is_atomic_part<manufacturer="Texas Instruments", partnumber="TLV62569PDRLR", footprint="Texas_DRL0006A_SOT-563_1.6x1.6mm_P0.5mm.kicad_mod", symbol="IC_TLV62569P_C398364.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C398364", manufacturer="Texas Instruments", partno="TLV62569PDRLR">
+    trait has_designator_prefix<prefix="U">
+    signal fb ~ pin 1
+    signal gnd ~ pin 2
+    signal vin ~ pin 3
+    signal sw ~ pin 4
+    signal en ~ pin 5
+    signal pg ~ pin 6
+
+component L_2016_470nH_C22468828:
+    """470nH, Isat 5.5A (LanTu Micro STC201610-R47MT, LCSC C22468828)."""
+    trait is_atomic_part<manufacturer="LanTu Micro", partnumber="STC201610-R47MT", footprint="L_STC201610.kicad_mod", symbol="L_2016_470nH_C22468828.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C22468828", manufacturer="LanTu Micro", partno="STC201610-R47MT">
+    trait has_designator_prefix<prefix="L">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component L_2016_1uH_C22468829:
+    """1uH, Isat 4.2A (LanTu Micro STC201610-1R0MT, LCSC C22468829)."""
+    trait is_atomic_part<manufacturer="LanTu Micro", partnumber="STC201610-1R0MT", footprint="L_STC201610.kicad_mod", symbol="L_2016_1uH_C22468829.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C22468829", manufacturer="LanTu Micro", partno="STC201610-1R0MT">
+    trait has_designator_prefix<prefix="L">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component Q_CSD87313DMS_C2863848:
+    """30V common-drain dual N-MOSFET, SLPS642 Table 1 p.9 (Texas Instruments CSD87313DMS, LCSC C2863848)."""
+    trait is_atomic_part<manufacturer="Texas Instruments", partnumber="CSD87313DMS", footprint="Texas_DMS_VSON-8_3.3x3.3mm_P0.65mm.kicad_mod", symbol="Q_CSD87313DMS_C2863848.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C2863848", manufacturer="Texas Instruments", partno="CSD87313DMS">
+    trait has_designator_prefix<prefix="Q">
+    signal g1 ~ pin 1
+    signal d ~ pin 2
+    d ~ pin 3
+    signal g2 ~ pin 4
+    signal s2 ~ pin 5
+    s2 ~ pin 6
+    signal s1 ~ pin 7
+    s1 ~ pin 8
+
+component D_B5817WS_C114023:
+    """MDD B5817WS Rev 2025A4 p.1 bar at cathode, p.3 SOD-323 lands. KiCad K=1."""
+    trait is_atomic_part<manufacturer="MDD", partnumber="B5817WS", footprint="D_MDD_SOD323.kicad_mod", symbol="D_B5817WS_C114023.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C114023", manufacturer="MDD", partno="B5817WS">
+    trait has_designator_prefix<prefix="D">
+    signal cathode ~ pin 1
+    signal anode ~ pin 2

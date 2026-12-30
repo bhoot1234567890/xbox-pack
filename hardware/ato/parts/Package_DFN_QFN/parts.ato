@@ -1,0 +1,37 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component IC_BQ24250_C180432:
+    """1-cell switch-mode charger with power path (Texas Instruments BQ24250RGER, LCSC C180432)."""
+    trait is_atomic_part<manufacturer="Texas Instruments", partnumber="BQ24250RGER", footprint="Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm.kicad_mod", symbol="IC_BQ24250_C180432.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C180432", manufacturer="Texas Instruments", partno="BQ24250RGER">
+    trait has_designator_prefix<prefix="U">
+    signal ce_n ~ pin 1
+    signal en1 ~ pin 2
+    signal en2 ~ pin 3
+    signal agnd ~ pin 4
+    signal sda ~ pin 5
+    signal scl ~ pin 6
+    signal stat ~ pin 7
+    signal int_n ~ pin 8
+    signal ts ~ pin 9
+    signal iset ~ pin 10
+    signal bat ~ pin 11
+    bat ~ pin 12
+    signal sys ~ pin 13
+    sys ~ pin 14
+    signal pgnd ~ pin 15
+    pgnd ~ pin 16
+    signal sw ~ pin 17
+    sw ~ pin 18
+    signal vin ~ pin 19
+    signal pmid ~ pin 20
+    signal boot ~ pin 21
+    signal ilim ~ pin 22
+    signal vdpm ~ pin 23
+    signal ldo ~ pin 24
+    signal ep ~ pin 25

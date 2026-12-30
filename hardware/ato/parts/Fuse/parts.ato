@@ -1,0 +1,14 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component F_0402_1A_C136321:
+    """1A 32V one-shot fuse (JFC JFC0402-1100FS, LCSC C136321)."""
+    trait is_atomic_part<manufacturer="JFC", partnumber="JFC0402-1100FS", footprint="Fuse_0402_1005Metric.kicad_mod", symbol="F_0402_1A_C136321.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C136321", manufacturer="JFC", partno="JFC0402-1100FS">
+    trait has_designator_prefix<prefix="F">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2

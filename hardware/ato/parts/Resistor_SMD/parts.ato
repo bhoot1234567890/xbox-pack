@@ -1,0 +1,152 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component R_0402_402k_C25785:
+    """402k 1% (UNI-ROYAL 0402WGF4023TCE, LCSC C25785)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF4023TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_402k_C25785.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25785", manufacturer="UNI-ROYAL", partno="0402WGF4023TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_100k_C25741:
+    """100k 1% (UNI-ROYAL 0402WGF1003TCE, LCSC C25741)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF1003TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_100k_C25741.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25741", manufacturer="UNI-ROYAL", partno="0402WGF1003TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_510R_C25123:
+    """510R 1% (UNI-ROYAL 0402WGF5100TCE, LCSC C25123)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF5100TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_510R_C25123.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25123", manufacturer="UNI-ROYAL", partno="0402WGF5100TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_7k32_C407666:
+    """7.32k 1% (UNI-ROYAL 0402WGF7321TCE, LCSC C407666)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF7321TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_7k32_C407666.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C407666", manufacturer="UNI-ROYAL", partno="0402WGF7321TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+# Viking-ARG.pdf pp. 2-3: 02 = 0402, B = 0.1%, C = 25 ppm/K, 1/16 W at 70 C.
+component R_0402_7k32_C2684542:
+    """7.32k 0.1% (Viking Tech ARG02BTC7321, LCSC C2684542)."""
+    trait is_atomic_part<manufacturer="Viking Tech", partnumber="ARG02BTC7321", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_7k32_C2684542.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C2684542", manufacturer="Viking Tech", partno="ARG02BTC7321">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_16k5_C2441158:
+    """16.5k 0.1% (Viking Tech ARG02BTC1652, LCSC C2441158)."""
+    trait is_atomic_part<manufacturer="Viking Tech", partnumber="ARG02BTC1652", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_16k5_C2441158.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C2441158", manufacturer="Viking Tech", partno="ARG02BTC1652">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_330R_C25104:
+    """330R 1% (UNI-ROYAL 0402WGF3300TCE, LCSC C25104)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF3300TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_330R_C25104.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25104", manufacturer="UNI-ROYAL", partno="0402WGF3300TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0603_2k7_C13167:
+    """2.7k 1% (UNI-ROYAL 0603WAF2701T5E, LCSC C13167)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0603WAF2701T5E", footprint="R_UNI_ROYAL_0603.kicad_mod", symbol="R_0603_2k7_C13167.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C13167", manufacturer="UNI-ROYAL", partno="0603WAF2701T5E">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_10k_C25744:
+    """10k 1% (UNI-ROYAL 0402WGF1002TCE, LCSC C25744)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF1002TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_10k_C25744.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25744", manufacturer="UNI-ROYAL", partno="0402WGF1002TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_2512_50mR_C413486:
+    """50mR 1% 1W metal strip (Vishay WSL2512R0500FEA, LCSC C413486)."""
+    trait is_atomic_part<manufacturer="Vishay", partnumber="WSL2512R0500FEA", footprint="R_Vishay_WSL2512_7mR-500mR.kicad_mod", symbol="R_2512_50mR_C413486.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C413486", manufacturer="Vishay", partno="WSL2512R0500FEA">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_820R_C25135:
+    """820R 1% (UNI-ROYAL 0402WGF8200TCE, LCSC C25135)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF8200TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_820R_C25135.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25135", manufacturer="UNI-ROYAL", partno="0402WGF8200TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_270k_C25770:
+    """270k 1% (UNI-ROYAL 0402WGF2703TCE, LCSC C25770)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF2703TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_270k_C25770.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25770", manufacturer="UNI-ROYAL", partno="0402WGF2703TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_2k_C4109:
+    """2k 1% (UNI-ROYAL 0402WGF2001TCE, LCSC C4109)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF2001TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_2k_C4109.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C4109", manufacturer="UNI-ROYAL", partno="0402WGF2001TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_1M27_C423247:
+    """1.27M 1% (UNI-ROYAL 0402WGF1274TCE, LCSC C423247)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF1274TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_1M27_C423247.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C423247", manufacturer="UNI-ROYAL", partno="0402WGF1274TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_820k_C67558:
+    """820k 1% (UNI-ROYAL 0402WGF8203TCE, LCSC C67558)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF8203TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_820k_C67558.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C67558", manufacturer="UNI-ROYAL", partno="0402WGF8203TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_10M_C26082:
+    """10M 1% (UNI-ROYAL 0402WGF1005TCE, LCSC C26082)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF1005TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_10M_C26082.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C26082", manufacturer="UNI-ROYAL", partno="0402WGF1005TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+component R_0402_12k_C25752:
+    """12k 1% (UNI-ROYAL 0402WGF1202TCE, LCSC C25752)."""
+    trait is_atomic_part<manufacturer="UNI-ROYAL", partnumber="0402WGF1202TCE", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_12k_C25752.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C25752", manufacturer="UNI-ROYAL", partno="0402WGF1202TCE">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2
+
+# YAGEO RT, pp. 2, 6, 8. B = 0.1%, D = 25 ppm/K, 0402 = 1/16 W.
+component R_0402_66k5_C852884:
+    """66.5k 0.1% (YAGEO RT0402BRD0766K5L, LCSC C852884)."""
+    trait is_atomic_part<manufacturer="YAGEO", partnumber="RT0402BRD0766K5L", footprint="R_0402_1005Metric.kicad_mod", symbol="R_0402_66k5_C852884.kicad_sym">
+    trait has_part_picked::by_supplier<supplier_id="lcsc", supplier_partno="C852884", manufacturer="YAGEO", partno="RT0402BRD0766K5L">
+    trait has_designator_prefix<prefix="R">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2

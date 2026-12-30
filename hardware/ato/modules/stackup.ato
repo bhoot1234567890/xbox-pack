@@ -1,0 +1,32 @@
+#pragma experiment("TRAITS")
+
+import is_pcb_stackup
+import PCBLayer
+import is_pcb_manufacturer
+import is_company
+import has_part_removed
+
+module JLCPCB:
+    trait is_pcb_manufacturer
+    trait is_company<name="JLCPCB", country="CHN", website="https://www.jlcpcb.com">
+    trait has_part_removed
+
+module JLC2L_08:
+    """Two-layer FR-4, 0.8 mm nominal finished thickness with 1 oz copper."""
+    trait is_pcb_stackup
+    trait has_part_removed
+    is_default_stackup = True
+    manufacturer = new JLCPCB
+    layers = new PCBLayer[3]
+
+    # Nominal design model. Fabricator selects the actual core and plating.
+    layers[0].layer_type = "COPPER"
+    layers[1].layer_type = "CORE"
+    layers[2].layer_type = "COPPER"
+    layers[0].thickness = 0.035mm
+    layers[1].thickness = 0.730mm
+    layers[2].thickness = 0.035mm
+    layers[0].material = "COPPER"
+    layers[1].material = "FR4"
+    layers[2].material = "COPPER"
+    layers[1].relative_permittivity = 4.5

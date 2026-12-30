@@ -1,0 +1,14 @@
+#pragma experiment("TRAITS")
+
+import is_atomic_part
+import has_part_picked
+import has_part_removed
+import has_designator_prefix
+
+component SolderJumper_Open:
+    """normally-open solder jumper (bare copper, no BOM line)."""
+    trait is_atomic_part<manufacturer="KiCad", partnumber="SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm", footprint="SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm.kicad_mod", symbol="SolderJumper_Open.kicad_sym">
+    trait has_part_removed
+    trait has_designator_prefix<prefix="JP">
+    signal p1 ~ pin 1
+    signal p2 ~ pin 2

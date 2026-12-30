@@ -1,0 +1,86 @@
+#pragma experiment("TRAITS")
+#pragma experiment("INSTANCE_TRAITS")
+
+"""
+Xbox Series controller battery pack, 2x 14500 in parallel, 3.0V output.
+Power input is the controller's 5V bay contact only. Requirements: ../../SPEC.md
+"""
+
+import ElectricPower
+import is_pcb
+import RectangularBoardShape
+import has_designator
+import has_net_name
+
+from "modules/charger.ato" import Charger
+from "modules/protection.ato" import Protection
+from "modules/buck.ato" import Buck
+from "modules/stackup.ato" import JLC2L_08
+from "parts/TestPoint/parts.ato" import Pad_2x2mm
+from "parts/TestPoint/parts.ato" import Pad_1p5mm
+
+module XboxPack:
+    trait is_pcb
+    stackup = new JLC2L_08
+
+    outline = new RectangularBoardShape
+    outline.x = 48.0mm
+    outline.y = 10.0mm
+    outline.corner_radius = 0.5mm
+
+    v5 = new ElectricPower
+    vbat = new ElectricPower
+    vsys = new ElectricPower
+    v3 = new ElectricPower
+    assert v5.voltage within 4.35V to 5.5V
+    assert vbat.voltage within 2.8V to 4.3V
+    assert vsys.voltage within 2.8V to 4.5V
+    assert v3.voltage within 2.7V to 3.1V
+
+    charger = new Charger
+    protection = new Protection
+    buck = new Buck
+
+    # Wire pads to the contact board (geometry pending bay measurements)
+    j5 = new Pad_2x2mm
+    j6 = new Pad_2x2mm
+    j7 = new Pad_2x2mm
+    j8 = new Pad_1p5mm
+    j9 = new Pad_1p5mm
+    j10 = new Pad_1p5mm
+
+    trait j5 has_designator<designator="J5">
+    trait j6 has_designator<designator="J6">
+    trait j7 has_designator<designator="J7">
+    trait j8 has_designator<designator="J8">
+    trait j9 has_designator<designator="J9">
+    trait j10 has_designator<designator="J10">
+
+    signal ctrl_scl
+    signal ctrl_sda
+    signal ctrl_pnc
+    trait v5.hv has_net_name<name="CTRL_5V">
+    trait v5.lv has_net_name<name="GND">
+    trait vbat.hv has_net_name<name="VBAT">
+    trait vsys.hv has_net_name<name="VSYS">
+    trait v3.hv has_net_name<name="AA_3V0">
+    trait ctrl_scl has_net_name<name="CTRL_SCL">
+    trait ctrl_sda has_net_name<name="CTRL_SDA">
+    trait ctrl_pnc has_net_name<name="CTRL_PNC">
+
+    v5 ~ charger.vbus
+    vbat ~ charger.vbat
+    vbat ~ protection.vbat
+    vsys ~ charger.vsys
+    vsys ~ buck.vin
+    v3 ~ buck.vout
+    v3 ~ charger.logic
+
+    v5.hv ~ j5.contact
+    v3.hv ~ j6.contact
+    v3.lv ~ j7.contact
+    ctrl_scl ~ j8.contact
+    ctrl_scl ~ charger.ctrl_scl
+    ctrl_sda ~ j9.contact
+    ctrl_sda ~ charger.ctrl_sda
+    ctrl_pnc ~ j10.contact
