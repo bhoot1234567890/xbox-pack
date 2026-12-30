@@ -8,7 +8,8 @@
   <a href="hardware/kicad/xbox-pack.kicad_pcb"><b>PCB</b></a> &nbsp; · &nbsp;
   <a href="case/stl/"><b>Case files</b></a> &nbsp; · &nbsp;
   <a href="fab/electrical-verification.md"><b>Test results</b></a> &nbsp; · &nbsp;
-  <a href="#why-i-paused-the-build"><b>Cost</b></a>
+  <a href="#why-i-paused-the-build"><b>Cost</b></a> &nbsp; · &nbsp;
+  <a href="#licensing"><b>Licensing</b></a>
 </p>
 
 I wanted to charge an Xbox Series controller through its own USB-C port and keep the back of the controller flush. That left a narrow space between two cylindrical cells for the electronics. The result is a **48 × 10 mm power board**, a separate contact board and a printed case that doubles as the battery cover. The design runs without firmware.
@@ -95,6 +96,18 @@ python3 sim/run_spice.py quick
 | Simulations | [Protection model](sim/protection.py) · [full converter model setup](sim/models/TLV62569P.md) · [component references](datasheets/README.md) |
 
 The schematic and board are generated. Edit the sources above before rebuilding. The [build sequence](AGENTS.md#this-project) uses the classic atopile 0.15 CLI, KiCad 10 and KiCad’s Python environment. The paths assume macOS. Rebuilding the case requires locally prepared scan meshes. The [printable STLs](case/stl/) can be inspected independently.
+
+## Licensing
+
+| What you want to reuse | License |
+| --- | --- |
+| Boards, schematics, original mechanical designs and the scripts that generate them | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
+| Standalone simulation, verification and rendering tools | [MIT](LICENSES/MIT.txt) |
+| Original documentation, illustrations and renders | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
+
+If you distribute a pack or board, give each recipient the complete source for the version you built or tell them where to get it. If you share a modified design, keep the notices, describe and date your changes, and share the covered design under the same hardware license.
+
+The [file guide and attribution notes](LICENSE.md) explain which license applies to each path. Third-party rights, including rights in the controller scans and any geometry derived from them, remain with their owners. Check those permissions before reusing the case files.
 
 ---
 
